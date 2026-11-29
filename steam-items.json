@@ -1,5 +1,28 @@
 {
   "items": {
+    "heat_labs_founder": {
+      "name": "Founder Token",
+      "description": "PLACEHOLDER",
+      "appid": 4318510,
+      "contextid": "2",
+      "defindex": 7001,
+      "icon_url": "URL",
+      "icon_url_large": "URL",
+      "name_color": "FE1715",
+      "item_schema_type": "token",
+      "item_quality": 6,
+      "rarity": "Founder",
+      "attributes": {
+        "account_bound": true,
+        "tradable": false,
+        "marketable": false,
+        "giftable": false,
+        "stackable": false
+      },
+      "flags": {
+        "restriction": "admin_controlled"
+      }
+    },
     "heat_labs_team": {
       "name": "Team Token",
       "description": "Awarded to official team members who help build, maintain, and steer HEAT Labs. This token marks those directly involved in development, writing, content creation, and the long-term direction of HEAT Labs.",
@@ -10,7 +33,7 @@
       "icon_url_large": "URL",
       "name_color": "FF8300",
       "item_schema_type": "token",
-      "item_quality": 6,
+      "item_quality": 5,
       "rarity": "Team",
       "attributes": {
         "account_bound": true,
@@ -33,7 +56,7 @@
       "icon_url_large": "URL",
       "name_color": "9B59B6",
       "item_schema_type": "token",
-      "item_quality": 5,
+      "item_quality": 4,
       "rarity": "Supporter",
       "attributes": {
         "account_bound": true,
@@ -56,8 +79,31 @@
       "icon_url_large": "URL",
       "name_color": "2ECC71",
       "item_schema_type": "token",
-      "item_quality": 4,
+      "item_quality": 3,
       "rarity": "Contributor",
+      "attributes": {
+        "account_bound": true,
+        "tradable": false,
+        "marketable": false,
+        "giftable": false,
+        "stackable": false
+      },
+      "flags": {
+        "restriction": "admin_controlled"
+      }
+    },
+    "heat_labs_mod_maker": {
+      "name": "Mod Maker Token",
+      "description": "PLACEHOLDER",
+      "appid": 4318510,
+      "contextid": "2",
+      "defindex": 7003,
+      "icon_url": "URL",
+      "icon_url_large": "URL",
+      "name_color": "3498DB",
+      "item_schema_type": "token",
+      "item_quality": 2,
+      "rarity": "Mod Maker",
       "attributes": {
         "account_bound": true,
         "tradable": false,
@@ -79,7 +125,7 @@
       "icon_url_large": "URL",
       "name_color": "E74C3C",
       "item_schema_type": "token",
-      "item_quality": 4,
+      "item_quality": 1,
       "rarity": "Creator",
       "attributes": {
         "account_bound": true,
