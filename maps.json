@@ -964,13 +964,13 @@
       "featured": false,
       "introduction": "This map is still under review. Once our research and testing are complete, we’ll provide an in-depth introduction covering its key features, role balance, and unique elements.",
       "description": "We're still working on documenting this map. Our team is currently analyzing its layout, design choices, and gameplay flow.",
-      "image": "https://cdn8.heatlabs.net/maps/inferno/Inferno_Halloween.webp",
-      "video": "https://cdn8.heatlabs.net/maps/inferno/Inferno_VID.webm",
+      "image": "https://cdn8.heatlabs.net/maps/inferno-halloween/Inferno_Halloween_1.webp",
+      "video": "https://cdn8.heatlabs.net/maps/inferno-halloween/Inferno_VID.webm",
       "gallery": {
-        "image_1": "https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp",
-        "image_2": "https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp",
-        "image_3": "https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp",
-        "image_4": "https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp"
+        "image_1": "https://cdn8.heatlabs.net/maps/inferno-halloween/Inferno_Halloween_2.webp",
+        "image_2": "https://cdn8.heatlabs.net/maps/inferno-halloween/Inferno_Halloween_10.webp",
+        "image_3": "https://cdn8.heatlabs.net/maps/inferno-halloween/Inferno_Halloween_17.webp",
+        "image_4": "https://cdn8.heatlabs.net/maps/inferno-halloween/Inferno_Halloween_13.webp"
       },
       "gamemodes": {
         "conquest": {
@@ -985,7 +985,7 @@
           "win_condition": "2000 Points",
           "win_condition_description": "Conquest on {mapName} is won by the first team to reach 2,000 points before the match ends.",
           "pro_tip": "Tips for {mapName} on Conquest are currently unavailable. Check back later for useful strategies and recommendations.",
-          "topDown": "https://cdn8.heatlabs.net/maps/inferno/Inferno_Halloween_TD.webp"
+          "topDown": "https://cdn8.heatlabs.net/maps/inferno-halloween/Inferno_Halloween_TD.webp"
         },
         "hardpoint": {
           "mode_name": "Hardpoint",
@@ -999,7 +999,7 @@
           "win_condition": "2000 Points",
           "win_condition_description": "Hardpoint on {mapName} goes to the first team that earns 2,000 points before time expires.",
           "pro_tip": "Tips for {mapName} on Hardpoint are currently unavailable. Check back later for useful strategies and recommendations.",
-          "topDown": "https://cdn8.heatlabs.net/maps/inferno/Inferno_Halloween_TD.webp"
+          "topDown": "https://cdn8.heatlabs.net/maps/inferno-halloween/Inferno_Halloween_TD.webp"
         },
         "plant_defuse": {
           "mode_name": "Plant & Defuse",
@@ -1013,7 +1013,7 @@
           "win_condition": "Best of 5",
           "win_condition_description": "Plant & Defuse on {mapName} is played as a best-of-5, with the first team to win three rounds claiming victory.",
           "pro_tip": "Tips for {mapName} on Plant & Defuse are currently unavailable. Check back later for useful strategies and recommendations.",
-          "topDown": "https://cdn8.heatlabs.net/maps/inferno/Inferno_Halloween_TD.webp"
+          "topDown": "https://cdn8.heatlabs.net/maps/inferno-halloween/Inferno_Halloween_TD.webp"
         }
       }
     },
