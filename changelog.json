@@ -1,6 +1,299 @@
 {
   "updates": [
     {
+      "version": "0.7.247",
+      "date": "2026-12-01",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #584",
+      "description": "Full patch notes for Update v0.7.247 (#584), detailing all changes made on 01 December, 2026.",
+      "added": [
+        "Complete set of Steam item assets added to the asset library",
+        "New coin model images added",
+        "Two new news post card images added"
+      ],
+      "changed": [
+        "Steam item index updated with the correct paths to the new item assets",
+        "News index updated with two new posts"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.240",
+      "date": "2026-11-30",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #583",
+      "description": "Full patch notes for Update v0.7.240 (#583), detailing all changes made on 30 November, 2026.",
+      "added": [
+        "Two new news post card images added"
+      ],
+      "changed": [
+        "News index updated with two new posts"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.236",
+      "date": "2026-11-29",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #582",
+      "description": "Full patch notes for Update v0.7.236 (#582), detailing all changes made on 29 November, 2026.",
+      "added": [
+        "16 new event map images added for Inferno One",
+        "One new meme image added to the media library",
+        "Two new Steam item tokens added",
+        "Placeholder Steam item assets added for testing"
+      ],
+      "changed": [
+        "Inferno Halloween map index updated with the new image paths",
+        "Steam item icons updated with real placeholder images for testing",
+        "Steam item index updated with two new tokens and corrected item quality tiers",
+        "Steam item development index IDs corrected",
+        "Two map images moved into their dedicated map folder",
+        "20 Inferno One images moved to their correct locations",
+        "Meme index updated with one new image"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Corrected development index IDs in the Steam item index"
+      ]
+    },
+    {
+      "version": "0.7.223",
+      "date": "2026-11-28",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #581",
+      "description": "Full patch notes for Update v0.7.223 (#581), detailing all changes made on 28 November, 2026.",
+      "added": [
+        "Nothing was added in this update"
+      ],
+      "changed": [
+        "Nothing was changed in this update"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.219",
+      "date": "2026-11-27",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #580",
+      "description": "Full patch notes for Update v0.7.219 (#580), detailing all changes made on 27 November, 2026.",
+      "added": [
+        "Missing SVG logo variants added to the brand kit",
+        "One new news post card image added"
+      ],
+      "changed": [
+        "News index updated with one new post",
+        "Video index updated with one new video"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.213",
+      "date": "2026-11-26",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #579",
+      "description": "Full patch notes for Update v0.7.213 (#579), detailing all changes made on 26 November, 2026.",
+      "added": [
+        "Nothing was added in this update"
+      ],
+      "changed": [
+        "Nothing was changed in this update"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.209",
+      "date": "2026-11-25",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #578",
+      "description": "Full patch notes for Update v0.7.209 (#578), detailing all changes made on 25 November, 2026.",
+      "added": [
+        "Two new map pages added to the website",
+        "Nine new work-in-progress maps added to the map index",
+        "Two new map pages added to the search keyword and tracking pixel indexes",
+        "28 new map images added for Longshot",
+        "Nine new map card images added",
+        "Two new tank images added",
+        "Four new meme images added to the media library",
+        "One new news post card image added",
+        "One new news post added to the news index",
+        "Two new videos added to the video index",
+        "24 batches of CC assets added to the internal asset library"
+      ],
+      "changed": [
+        "Longshot map description refined and expanded",
+        "Longshot map description text added to the map data",
+        "Map index updated with new Longshot images",
+        "Map page data updated with two new pages",
+        "Search keyword index updated with two new map pages and one previously missing page",
+        "Tracking pixel index updated with two new map pages",
+        "Tank index updated with image paths for two new tank images",
+        "Division names updated for two tanks",
+        "Tank database details updated for two tanks",
+        "Agent story data updated for two tanks",
+        "All work-in-progress map pages moved to their final locations",
+        "Map page logic updated to support cards that cannot be used",
+        "Main map page logic updated with corrected data paths"
+      ],
+      "removed": [
+        "One scrapped page removed from the page data index",
+        "One scrapped page removed from the tracking pixel index",
+        "One scrapped page removed from the search keyword index",
+        "One duplicate Longshot map image removed",
+        "Web version of the game configurator scrapped and removed from the project"
+      ],
+      "fixed": [
+        "Broken image path corrected",
+        "Incorrect tracking pixel tag corrected for one map page",
+        "Tracking pixel tag corrected for one map page on the website",
+        "Incorrect data paths in the main map page logic corrected"
+      ]
+    },
+    {
+      "version": "0.7.176",
+      "date": "2026-11-24",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #577",
+      "description": "Full patch notes for Update v0.7.176 (#577), detailing all changes made on 24 November, 2026.",
+      "added": [
+        "Nothing was added in this update"
+      ],
+      "changed": [
+        "Nothing was changed in this update"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.172",
+      "date": "2026-11-23",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #576",
+      "description": "Full patch notes for Update v0.7.172 (#576), detailing all changes made on 23 November, 2026.",
+      "added": [
+        "Two new meme images added to the media library"
+      ],
+      "changed": [
+        "Meme index updated with two new images",
+        "Replay Manager updated with support for custom game mode display names",
+        "Internal tool functionality tweaked"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.166",
+      "date": "2026-11-22",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #575",
+      "description": "Full patch notes for Update v0.7.166 (#575), detailing all changes made on 22 November, 2026.",
+      "added": [
+        "Nothing was added in this update"
+      ],
+      "changed": [
+        "Nothing was changed in this update"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.162",
+      "date": "2026-11-21",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #574",
+      "description": "Full patch notes for Update v0.7.162 (#574), detailing all changes made on 21 November, 2026.",
+      "added": [
+        "Nothing was added in this update"
+      ],
+      "changed": [
+        "Nothing was changed in this update"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.158",
+      "date": "2026-11-20",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #573",
+      "description": "Full patch notes for Update v0.7.158 (#573), detailing all changes made on 20 November, 2026.",
+      "added": [
+        "New 384x384 image added to the media library",
+        "Two new images added for the latest news posts"
+      ],
+      "changed": [
+        "News index updated with two new posts"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.153",
+      "date": "2026-11-19",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #572",
+      "description": "Full patch notes for Update v0.7.153 (#572), detailing all changes made on 19 November, 2026.",
+      "added": [
+        "Nothing was added in this update"
+      ],
+      "changed": [
+        "Configuration settings updated for one internal tool"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
       "version": "0.7.149",
       "date": "2026-11-18",
       "author": "HEAT Labs Team",
