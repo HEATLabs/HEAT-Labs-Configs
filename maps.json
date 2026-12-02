@@ -232,7 +232,7 @@
       "type": "Volcanic",
       "terrain": "Volcanic",
       "size": "1243m x 1128m",
-      "featured": true,
+      "featured": false,
       "introduction": "A settlement caught in the path of an active volcanic eruption. Rivers of molten lava cut through the landscape, surrounding abandoned industry and a small town. The winding terrain and natural lava barriers create a dynamic battlefield, offering a mix of open sightlines, urban cover, and narrow routes for close-quarters combat.",
       "description": "Inferno One is a volcanic town map, mixing residential streets and public facilities with the natural hazards of flowing lava. Expect tight, close-quarter fights through the town itself, opening into higher-risk zones with volcanic terrain surrounding them.",
       "image": "https://cdn8.heatlabs.net/maps/inferno/Inferno_1.webp",
@@ -867,7 +867,7 @@
     {
       "id": 15,
       "state": "displayed",
-      "status": "To Be Released",
+      "status": "Available Now",
       "name": "Longshot",
       "slug": "longshot",
       "type": "Mountainous",
