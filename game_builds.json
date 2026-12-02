@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-10-21T10:11:57.089587",
+  "last_updated": "2026-12-02T11:37:50.807582",
   "builds": {
     "World of Tanks: HEAT": {
       "39c08ff0c694c4f5caefc19ad539385e93191f666e6f49a3902b66d74d24ca1c": {
@@ -1547,6 +1547,158 @@
                 "package": "cw_0.0.453.6509_client.wgpkg.006",
                 "size_bytes": 4070872663,
                 "size_formatted": "3.79 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              }
+            ]
+          }
+        ],
+        "delay_preload": false
+      },
+      "9f576620380462c86b8ebce9e40e9146f481377a14b90d30611bec252704d3d1": {
+        "build_info": {
+          "content_hash": "9f576620380462c86b8ebce9e40e9146f481377a14b90d30611bec252704d3d1",
+          "display_name": "World of Tanks: HEAT",
+          "build_date": "2026.07.15 09:55:34",
+          "version_name": "1.3.0",
+          "compressed_size": "23.22 GB",
+          "uncompressed_size": "28.94 GB",
+          "file_count": 6
+        },
+        "web_seeds": [
+          {
+            "url": "http://dl-cw-gc.wargaming.net/heat.ww.production/wds_default/patches/",
+            "threads": 4,
+            "protocol": ""
+          }
+        ],
+        "patches": [
+          {
+            "chain_type": "install",
+            "part": "client",
+            "version_to": "0.0.480.6714",
+            "files": [
+              {
+                "file_name": "0.0.480.6714/heat_0.0.480.6714_client.wgpkg.001",
+                "package": "heat_0.0.480.6714_client.wgpkg.001",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 31071318763,
+                "unpacked_formatted": "28.94 GB"
+              },
+              {
+                "file_name": "0.0.480.6714/heat_0.0.480.6714_client.wgpkg.002",
+                "package": "heat_0.0.480.6714_client.wgpkg.002",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              },
+              {
+                "file_name": "0.0.480.6714/heat_0.0.480.6714_client.wgpkg.003",
+                "package": "heat_0.0.480.6714_client.wgpkg.003",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              },
+              {
+                "file_name": "0.0.480.6714/heat_0.0.480.6714_client.wgpkg.004",
+                "package": "heat_0.0.480.6714_client.wgpkg.004",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              },
+              {
+                "file_name": "0.0.480.6714/heat_0.0.480.6714_client.wgpkg.005",
+                "package": "heat_0.0.480.6714_client.wgpkg.005",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              },
+              {
+                "file_name": "0.0.480.6714/heat_0.0.480.6714_client.wgpkg.006",
+                "package": "heat_0.0.480.6714_client.wgpkg.006",
+                "size_bytes": 3959739143,
+                "size_formatted": "3.69 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              }
+            ]
+          }
+        ],
+        "delay_preload": false
+      },
+      "db5ed7a894b1132938fb12e7f42bca65d97db899e46849480d3e44adca3d0c70": {
+        "build_info": {
+          "content_hash": "db5ed7a894b1132938fb12e7f42bca65d97db899e46849480d3e44adca3d0c70",
+          "display_name": "World of Tanks: HEAT",
+          "build_date": "2026.04.22 11:29:01",
+          "version_name": "0.0.476.6681",
+          "compressed_size": "22.27 GB",
+          "uncompressed_size": "26.81 GB",
+          "file_count": 6
+        },
+        "web_seeds": [
+          {
+            "url": "http://patches-dms.wargaming.net/cw/cw.ltdemo.production/{secret}/patches/",
+            "threads": 4,
+            "protocol": ""
+          }
+        ],
+        "patches": [
+          {
+            "chain_type": "install",
+            "part": "client",
+            "version_to": "0.0.476.6681",
+            "files": [
+              {
+                "file_name": "0.0.476.6681/cw_0.0.476.6681_client.wgpkg.001",
+                "package": "cw_0.0.476.6681_client.wgpkg.001",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 28782332007,
+                "unpacked_formatted": "26.81 GB"
+              },
+              {
+                "file_name": "0.0.476.6681/cw_0.0.476.6681_client.wgpkg.002",
+                "package": "cw_0.0.476.6681_client.wgpkg.002",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              },
+              {
+                "file_name": "0.0.476.6681/cw_0.0.476.6681_client.wgpkg.003",
+                "package": "cw_0.0.476.6681_client.wgpkg.003",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              },
+              {
+                "file_name": "0.0.476.6681/cw_0.0.476.6681_client.wgpkg.004",
+                "package": "cw_0.0.476.6681_client.wgpkg.004",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              },
+              {
+                "file_name": "0.0.476.6681/cw_0.0.476.6681_client.wgpkg.005",
+                "package": "cw_0.0.476.6681_client.wgpkg.005",
+                "size_bytes": 4194304000,
+                "size_formatted": "3.91 GB",
+                "unpacked_bytes": 0,
+                "unpacked_formatted": "0 B"
+              },
+              {
+                "file_name": "0.0.476.6681/cw_0.0.476.6681_client.wgpkg.006",
+                "package": "cw_0.0.476.6681_client.wgpkg.006",
+                "size_bytes": 2942635766,
+                "size_formatted": "2.74 GB",
                 "unpacked_bytes": 0,
                 "unpacked_formatted": "0 B"
               }
