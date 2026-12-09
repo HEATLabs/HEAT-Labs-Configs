@@ -1,5 +1,96 @@
 {
+  "2026-12-08": [
+    "[HEAT-Labs-Configs] fixed 2 incorrect model paths",
+    "[HEAT-Labs-Configs] updated sections data for 1 guide to be displayed in map pages aswell",
+    "[HEAT-Labs-Configs] fixed incorrect standard name for 1 tank model path",
+    "[HEAT-Labs-Configs] updated model paths for 1 tank",
+    "[HEAT-Labs-Configs] updated model paths for 3 tanks",
+    "[HEAT-Labs-Configs] updated meme index with 5 new videos",
+    "[HEAT-Labs-Images] added 1 new meme video",
+    "[HEAT-Labs-Images] converted 4 video memes to webm",
+    "[HEAT-Labs-Models] fixed incorrect standard name for 1 tank model file",
+    "[HEAT-Labs-Models] added HD and SD models for M60A3E2",
+    "[HEAT-Labs-Models] added 1 new model for leo 1a6a1",
+    "[HEAT-Labs-Models] updated model name for M1E1",
+    "[HEAT-Labs-Models-Development] adding website hangar",
+    "[HEAT-Labs-Models-Development] transfered GLB models"
+  ],
+  "2026-12-07": [
+    "[HEAT-Labs-Configs] updated guide index with 1 new post",
+    "[HEAT-Labs-Configs] updated meme index with 2 new images",
+    "[HEAT-Labs-Configs] fixed incorrect icon path for 1 tank",
+    "[HEAT-Labs-Database] charge shot? because that's why",
+    "[HEAT-Labs-Database] LOSAT summary, probably (this vehicle is outright disgusting)",
+    "[HEAT-Labs-Images] added 2 new meme images",
+    "[HEAT-Labs-Images-Guides] added 1 new guide image card",
+    "[HEAT-Labs-Images-Tanks] added image assets for 1 new agent",
+    "[HEAT-Labs-Website] LOSAT title description",
+    "[HEAT-Labs-Website] fixed incorrect icon path for 2 tanks",
+    "[HEAT-Labs-Website-Development] fixed incorrect icon path for 2 tanks"
+  ],
+  "2026-12-06": [
+    "[HEAT-Labs-Configs] updated meme index with 1 new image",
+    "[HEAT-Labs-Configs] updated losat statistics",
+    "[HEAT-Labs-Configs] updated meme index with 1 new image",
+    "[HEAT-Labs-Configs] updated module slot data for 2 tanks",
+    "[HEAT-Labs-Configs] updated meme index with 1 new image",
+    "[HEAT-Labs-Database] updated perks data",
+    "[HEAT-Labs-Database] updated gamemodes data",
+    "[HEAT-Labs-Database] updated tank mission data",
+    "[HEAT-Labs-Database] tweaked module placeholder path",
+    "[HEAT-Labs-Database] moved all module icons to temp placeholder path",
+    "[HEAT-Labs-Database] fixed 1 incorrect agent ability icon path",
+    "[HEAT-Labs-Database] fixed 1 firing mode missing path",
+    "[HEAT-Labs-Database] fixed 2 incorrect trait icon paths",
+    "[HEAT-Labs-Database] updated all tank data with new icon and video paths",
+    "[HEAT-Labs-Database] updated all tanks with new firing mode icon paths",
+    "[HEAT-Labs-Database] removed outdated data from 4 tanks",
+    "[HEAT-Labs-Database] updated data for all unreleased tanks",
+    "[HEAT-Labs-Database] updated all role ability data with paths to icon and video",
+    "[HEAT-Labs-Database] added complete role ability texts",
+    "[HEAT-Labs-Images] added 1 new meme image",
+    "[HEAT-Labs-Images] added 1 new meme image",
+    "[HEAT-Labs-Images] added 1 new meme",
+    "[HEAT-Labs-Images-Tanks] added complete set of all module icons",
+    "[HEAT-Labs-Images-Tanks] renamed 1 trait icon",
+    "[HEAT-Labs-Images-Tanks] removed more unused / scrapped icons",
+    "[HEAT-Labs-Images-Tanks] removed more unused or deprecated icons",
+    "[HEAT-Labs-Images-Tanks] moved firing modes to dedicated folder, deleted extra icons",
+    "[HEAT-Labs-Images-Tanks] moved traits to dedicated folder",
+    "[HEAT-Labs-Images-Tanks] added missing tank ability icons and videos",
+    "[HEAT-Labs-Images-Tanks] added 63 new tank ability icons",
+    "[HEAT-Labs-Images-Tanks] updated tank ability 7 icons",
+    "[HEAT-Labs-Images-Tanks] added missing video assets",
+    "[HEAT-Labs-Images-Tanks] removed duplicate and deprecated icon assets",
+    "[HEAT-Labs-Images-Tanks] moved all ability icons to dedicated folder for easier pathing",
+    "[HEAT-Labs-Images-Tanks] added role ability videos",
+    "[HEAT-Labs-Images-Tanks] added role ability icons",
+    "[HEAT-Labs-Images-Tanks] updated placeholder image sizes",
+    "[HEAT-Labs-Internal-Tools] updated 1 internal tool",
+    "[HEAT-Labs-Static] updated tank page logic to feature role abilities",
+    "[HEAT-Labs-Website-Development] updated tank page logic to feature role abilities"
+  ],
+  "2026-12-05": [
+    "[HEAT-Labs-Database] Merge branch 'main' of https://github.com/HEATLabs/HEAT-Labs-Database",
+    "[HEAT-Labs-Database] M1R summary texts (probably) I played 3 battles and nearly fell over.",
+    "[HEAT-Labs-Website] spelling corrections",
+    "[HEAT-Labs-Website] I guess something about the M1R?"
+  ],
+  "2026-12-03": [
+    "[HEAT-Labs-Configs] updated news index with 1 new article",
+    "[HEAT-Labs-Configs] updated guide index with 1 new guide",
+    "[HEAT-Labs-Images-Guides] added 1 new guide image",
+    "[HEAT-Labs-Images-News] added 1 new news card image"
+  ],
   "2026-12-02": [
+    "[HEAT-Labs-Configs] updated credit field for 4 tanks",
+    "[HEAT-Labs-Configs] tweaked roles for 11 tanks",
+    "[HEAT-Labs-Configs] updated project statistics",
+    "[HEAT-Labs-Configs] updated changelog",
+    "[HEAT-Labs-Configs] updated daily commit log",
+    "[HEAT-Labs-Configs] updated cloudflare traffic data",
+    "[HEAT-Labs-Configs] updated GSC export data",
+    "[HEAT-Labs-Configs] updated GSC index data",
     "[HEAT-Labs-Configs] updated news index with 1 new post",
     "[HEAT-Labs-Configs] tweaked side gallery image names for all tanks",
     "[HEAT-Labs-Configs] standardized all tank image asset names",
@@ -9,6 +100,7 @@
     "[HEAT-Labs-Configs] updated status for 1 agent",
     "[HEAT-Labs-Configs] updated map description for longshot",
     "[HEAT-Labs-Configs] updated game build data",
+    "[HEAT-Labs-Database] added placeholder field for role abilities in all tank data",
     "[HEAT-Labs-Database] tweaked asset data for 14 tanks",
     "[HEAT-Labs-Database] standardized all tank image asset names",
     "[HEAT-Labs-Images-News] added 1 new news post image",
@@ -257,41 +349,5 @@
     "[HEAT-Labs-Website] added 1 new tank page",
     "[HEAT-Labs-Website-Development] renamed 1 map page",
     "[HEAT-Labs-Website-Development] added 1 new tank page"
-  ],
-  "2026-11-08": [
-    "[HEAT-Labs-Internal-Tools] updated 1 discord tool",
-    "[HEAT-Labs-Internal-Tools] fixed one discord tool",
-    "[HEAT-Labs-Steam-Assets] tweaked System-Requirements",
-    "[HEAT-Labs-Steam-Assets] updated Steam System Requirements"
-  ],
-  "2026-11-07": [
-    "[HEAT-Labs-Configs] updated project statistics",
-    "[HEAT-Labs-Configs] updated daily commit log",
-    "[HEAT-Labs-Configs] updated changelog",
-    "[HEAT-Labs-Configs] updated GSC index data",
-    "[HEAT-Labs-Configs] updated GSC export data",
-    "[HEAT-Labs-Configs] updated cloudflare traffic data",
-    "[HEAT-Labs-Configs] updated page data files"
-  ],
-  "2026-11-05": [
-    "[HEAT-Labs-Configs] updated news index with 1 new article",
-    "[HEAT-Labs-Images-News] added 1 new news card image",
-    "[HEAT-Labs-Models-Development] tweaked filename format for 3 dev images",
-    "[HEAT-Labs-Mods] fixed incorrect section comments in all mod detail files",
-    "[HEAT-Labs-Mods] Merge pull request #6 from OxCone1/main"
-  ],
-  "2026-11-04": [
-    "[HEAT-Labs-Configs] updated news index with 1 new image",
-    "[HEAT-Labs-Images-News] added 1 new news card image",
-    "[HEAT-Labs-Mods] updated Linux download URL in Sentinel mod details"
-  ],
-  "2026-11-03": [
-    "[HEAT-Labs-Configs] updated guides index with 1 new guide",
-    "[HEAT-Labs-Images-Guides] added 1 new guide card image",
-    "[HEAT-Labs-Mods] Merge branch 'HEATLabs:main' into main"
-  ],
-  "2026-11-02": [
-    "[HEAT-Labs-Static] disabled halloween mode module",
-    "[HEAT-Labs-Website-Development] disabled halloween mode module"
   ]
 }
