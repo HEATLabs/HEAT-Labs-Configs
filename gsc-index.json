@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T19:22:11.641992",
+  "generated_at": "2026-12-09T17:22:06.743965",
   "site_url": "sc-domain:heatlabs.net",
   "data_type": "all_time",
   "data": {
     "site_url": "sc-domain:heatlabs.net",
-    "last_checked": "2026-12-02T19:22:10.806972",
+    "last_checked": "2026-12-09T17:22:05.749786",
     "date_range": {
       "start_date": "2025-05-16",
-      "end_date": "2026-12-02"
+      "end_date": "2026-12-09"
     },
     "pages": [
       {
@@ -20,10 +20,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 4376,
-        "impressions": 49060,
-        "ctr": 0.08919690175295557,
-        "position": 5.919771708112515
+        "clicks": 4508,
+        "impressions": 51219,
+        "ctr": 0.08801421347546809,
+        "position": 6.00622815751967
       },
       {
         "url": "https://heatlabs.net/",
@@ -35,10 +35,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 3912,
-        "impressions": 23790,
-        "ctr": 0.1644388398486759,
-        "position": 5.139512400168138
+        "clicks": 3985,
+        "impressions": 24720,
+        "ctr": 0.16120550161812297,
+        "position": 5.246601941747572
       },
       {
         "url": "https://heatlabs.net/tanks",
@@ -50,10 +50,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 3376,
-        "impressions": 33486,
-        "ctr": 0.10081825240398973,
-        "position": 7.729618347966314
+        "clicks": 3422,
+        "impressions": 34984,
+        "ctr": 0.09781614452321061,
+        "position": 7.858306654470615
       },
       {
         "url": "https://heatlabs.net/tanks/alvt",
@@ -65,10 +65,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 865,
-        "impressions": 11258,
-        "ctr": 0.07683425119914727,
-        "position": 3.1538461538461537
+        "clicks": 873,
+        "impressions": 11503,
+        "ctr": 0.07589324524037208,
+        "position": 3.1601321394418846
       },
       {
         "url": "https://heatlabs.net/tanks/xm1-90",
@@ -80,10 +80,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 864,
-        "impressions": 12046,
-        "ctr": 0.07172505395982069,
-        "position": 3.5874979246222813
+        "clicks": 870,
+        "impressions": 12307,
+        "ctr": 0.07069147639554725,
+        "position": 3.6493865279921995
       },
       {
         "url": "https://heatlabs.net/agents",
@@ -95,10 +95,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 828,
-        "impressions": 9273,
-        "ctr": 0.08929149142672274,
-        "position": 6.186455300334304
+        "clicks": 849,
+        "impressions": 9753,
+        "ctr": 0.08705013841894801,
+        "position": 6.192761201681534
       },
       {
         "url": "https://heatlabs.net/tanks/leopard-1a6a1",
@@ -110,10 +110,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 822,
-        "impressions": 13962,
-        "ctr": 0.0588740868070477,
-        "position": 4.543331900873801
+        "clicks": 840,
+        "impressions": 14631,
+        "ctr": 0.05741234365388558,
+        "position": 4.691271956804046
       },
       {
         "url": "https://heatlabs.net/players",
@@ -140,10 +140,25 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 598,
-        "impressions": 12228,
-        "ctr": 0.0489041543997383,
-        "position": 4.554465161923455
+        "clicks": 602,
+        "impressions": 12599,
+        "ctr": 0.04778156996587031,
+        "position": 4.542344630526232
+      },
+      {
+        "url": "https://heatlabs.net/tanks/amx-10-rc",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 591,
+        "impressions": 10652,
+        "ctr": 0.05548253849042433,
+        "position": 5.265583927900864
       },
       {
         "url": "https://heatlabs.net/guides/tank-guides",
@@ -161,21 +176,6 @@
         "position": 8.48873734242612
       },
       {
-        "url": "https://heatlabs.net/tanks/amx-10-rc",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 583,
-        "impressions": 10334,
-        "ctr": 0.056415715115153864,
-        "position": 5.135184826785369
-      },
-      {
         "url": "https://heatlabs.net/tanks/fv4030x",
         "status": "indexed_and_served",
         "last_crawled": null,
@@ -185,10 +185,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 577,
-        "impressions": 10536,
-        "ctr": 0.05476461655277145,
-        "position": 4.706245254365983
+        "clicks": 585,
+        "impressions": 10830,
+        "ctr": 0.054016620498614956,
+        "position": 4.780978762696215
       },
       {
         "url": "https://heatlabs.net/guides/tank-guides/xm1-v-build-guide",
@@ -215,10 +215,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 457,
-        "impressions": 58706,
-        "ctr": 0.007784553537968862,
-        "position": 7.146833373079413
+        "clicks": 470,
+        "impressions": 61464,
+        "ctr": 0.007646752570610439,
+        "position": 7.165495249251594
       },
       {
         "url": "https://heatlabs.net/playground/tierlist",
@@ -230,10 +230,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 318,
-        "impressions": 7909,
-        "ctr": 0.04020735870527247,
-        "position": 6.388165381211278
+        "clicks": 327,
+        "impressions": 8052,
+        "ctr": 0.040611028315946346,
+        "position": 6.3926974664679586
       },
       {
         "url": "https://heatlabs.net/maps",
@@ -245,10 +245,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 306,
-        "impressions": 6369,
-        "ctr": 0.048045219029674985,
-        "position": 6.706704349191396
+        "clicks": 318,
+        "impressions": 6702,
+        "ctr": 0.047448522829006266,
+        "position": 6.8213965980304385
       },
       {
         "url": "https://heatlabs.net/tanks/m3a1-bradley",
@@ -260,10 +260,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 300,
-        "impressions": 6137,
-        "ctr": 0.04888381945576014,
-        "position": 4.952093856933355
+        "clicks": 306,
+        "impressions": 6314,
+        "ctr": 0.048463731390560656,
+        "position": 5.015679442508711
       },
       {
         "url": "https://heatlabs.net/tanks/t-62av",
@@ -275,10 +275,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 289,
-        "impressions": 8281,
-        "ctr": 0.03489916676729864,
-        "position": 3.437386789035141
+        "clicks": 294,
+        "impressions": 8616,
+        "ctr": 0.034122562674094706,
+        "position": 3.47330547818013
       },
       {
         "url": "https://heatlabs.net/playground/game-servers",
@@ -305,10 +305,25 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 220,
-        "impressions": 2255,
-        "ctr": 0.0975609756097561,
-        "position": 3.5516629711751664
+        "clicks": 231,
+        "impressions": 2432,
+        "ctr": 0.09498355263157894,
+        "position": 3.609375
+      },
+      {
+        "url": "https://heatlabs.net/asset-gallery",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 219,
+        "impressions": 5291,
+        "ctr": 0.04139104139104139,
+        "position": 7.52069552069552
       },
       {
         "url": "https://heatlabs.net/steam-news/join-the-lodestar-program",
@@ -326,21 +341,6 @@
         "position": 4.959151610369206
       },
       {
-        "url": "https://heatlabs.net/asset-gallery",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 210,
-        "impressions": 5034,
-        "ctr": 0.041716328963051254,
-        "position": 7.457091775923718
-      },
-      {
         "url": "https://heatlabs.net/news",
         "status": "indexed_and_served",
         "last_crawled": null,
@@ -350,10 +350,25 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 199,
-        "impressions": 7789,
-        "ctr": 0.025548850943638464,
-        "position": 9.23661574014636
+        "clicks": 202,
+        "impressions": 7984,
+        "ctr": 0.02530060120240481,
+        "position": 9.262399799599198
+      },
+      {
+        "url": "https://heatlabs.net/tanks/t-72sh",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 171,
+        "impressions": 2162,
+        "ctr": 0.07909343200740056,
+        "position": 3.648936170212766
       },
       {
         "url": "https://heatlabs.net/agents/raketa",
@@ -365,10 +380,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 162,
-        "impressions": 2169,
-        "ctr": 0.07468879668049792,
-        "position": 4.531581373905025
+        "clicks": 163,
+        "impressions": 2229,
+        "ctr": 0.07312696276357111,
+        "position": 4.5796321220278156
       },
       {
         "url": "https://heatlabs.net/agents/ember",
@@ -380,10 +395,25 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
+        "clicks": 162,
+        "impressions": 2715,
+        "ctr": 0.05966850828729282,
+        "position": 4.878453038674033
+      },
+      {
+        "url": "https://heatlabs.net/tanks/object-287",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
         "clicks": 160,
-        "impressions": 2619,
-        "ctr": 0.061092019854906456,
-        "position": 4.839251622756777
+        "impressions": 7577,
+        "ctr": 0.021116536887950375,
+        "position": 6.129206810083146
       },
       {
         "url": "https://heatlabs.net/agents/chopper",
@@ -396,54 +426,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 158,
-        "impressions": 2603,
-        "ctr": 0.06069919323857088,
-        "position": 5.542835190165194
-      },
-      {
-        "url": "https://heatlabs.net/tanks/object-287",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 157,
-        "impressions": 7369,
-        "ctr": 0.021305468856018455,
-        "position": 6.1202334102320535
-      },
-      {
-        "url": "https://heatlabs.net/tanks/t-72sh",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 157,
-        "impressions": 1816,
-        "ctr": 0.08645374449339208,
-        "position": 3.22852422907489
-      },
-      {
-        "url": "https://heatlabs.net/guides",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 117,
-        "impressions": 5002,
-        "ctr": 0.023390643742503,
-        "position": 11.839864054378248
+        "impressions": 2753,
+        "ctr": 0.0573919360697421,
+        "position": 5.552488194696695
       },
       {
         "url": "https://heatlabs.net/tanks/m1-railgun",
@@ -455,10 +440,25 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 103,
-        "impressions": 1652,
-        "ctr": 0.06234866828087167,
-        "position": 5.621670702179177
+        "clicks": 145,
+        "impressions": 2260,
+        "ctr": 0.06415929203539823,
+        "position": 5.073893805309734
+      },
+      {
+        "url": "https://heatlabs.net/guides",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 118,
+        "impressions": 5343,
+        "ctr": 0.02208497099008048,
+        "position": 11.972113045105745
       },
       {
         "url": "https://heatlabs.net/agents/hound",
@@ -470,10 +470,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 98,
-        "impressions": 1723,
-        "ctr": 0.056877539175856064,
-        "position": 4.6035983749274525
+        "clicks": 100,
+        "impressions": 1833,
+        "ctr": 0.05455537370430987,
+        "position": 4.747408619749045
       },
       {
         "url": "https://heatlabs.net/blog/discovery-of-corex",
@@ -486,9 +486,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 94,
-        "impressions": 5013,
-        "ctr": 0.018751246758428087,
-        "position": 5.110113704368642
+        "impressions": 5161,
+        "ctr": 0.01821352451075373,
+        "position": 5.2034489440031
       },
       {
         "url": "https://heatlabs.net/blog",
@@ -501,9 +501,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 85,
-        "impressions": 3274,
-        "ctr": 0.02596212583995113,
-        "position": 10.142028100183262
+        "impressions": 3367,
+        "ctr": 0.025245025245025244,
+        "position": 10.196911196911197
       },
       {
         "url": "https://heatlabs.net/agents/reaper",
@@ -516,9 +516,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 69,
-        "impressions": 1239,
-        "ctr": 0.05569007263922518,
-        "position": 5.467312348668281
+        "impressions": 1274,
+        "ctr": 0.05416012558869702,
+        "position": 5.4976452119309265
       },
       {
         "url": "https://heatlabs.net/tanks/object-279",
@@ -530,10 +530,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 65,
-        "impressions": 2668,
-        "ctr": 0.024362818590704646,
-        "position": 7.962143928035982
+        "clicks": 67,
+        "impressions": 2835,
+        "ctr": 0.0236331569664903,
+        "position": 7.951322751322751
       },
       {
         "url": "https://heatlabs.net/tournaments",
@@ -545,10 +545,25 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 61,
-        "impressions": 1755,
-        "ctr": 0.034757834757834755,
-        "position": 10.31965811965812
+        "clicks": 62,
+        "impressions": 1833,
+        "ctr": 0.03382433169667212,
+        "position": 10.198581560283689
+      },
+      {
+        "url": "https://heatlabs.net/tanks/bat-4m",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 60,
+        "impressions": 995,
+        "ctr": 0.06030150753768844,
+        "position": 6.380904522613065
       },
       {
         "url": "https://heatlabs.net/playground/countdown",
@@ -566,21 +581,6 @@
         "position": 6.388338192419825
       },
       {
-        "url": "https://heatlabs.net/tanks/bat-4m",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 58,
-        "impressions": 972,
-        "ctr": 0.059670781893004114,
-        "position": 6.443415637860082
-      },
-      {
         "url": "https://heatlabs.net/playground",
         "status": "indexed_and_served",
         "last_crawled": null,
@@ -591,9 +591,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 50,
-        "impressions": 4674,
-        "ctr": 0.01069747539580659,
-        "position": 4.825417201540437
+        "impressions": 4747,
+        "ctr": 0.010532968190436065,
+        "position": 4.792711186012218
       },
       {
         "url": "https://heatlabs.net/agents/ray",
@@ -605,10 +605,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 31,
-        "impressions": 303,
-        "ctr": 0.10231023102310231,
-        "position": 5.8250825082508255
+        "clicks": 47,
+        "impressions": 450,
+        "ctr": 0.10444444444444445,
+        "position": 5.3
       },
       {
         "url": "https://heatlabs.net/tanks/m1150-abv",
@@ -620,10 +620,10 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 31,
-        "impressions": 386,
-        "ctr": 0.08031088082901554,
-        "position": 3.5958549222797926
+        "clicks": 34,
+        "impressions": 553,
+        "ctr": 0.06148282097649186,
+        "position": 4.330922242314648
       },
       {
         "url": "https://heatlabs.net/news/medals-explained",
@@ -650,10 +650,25 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
-        "clicks": 25,
-        "impressions": 2089,
-        "ctr": 0.011967448539971278,
-        "position": 7.831498324557204
+        "clicks": 27,
+        "impressions": 2188,
+        "ctr": 0.012340036563071298,
+        "position": 7.828610603290676
+      },
+      {
+        "url": "https://heatlabs.net/tanks/losat",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 24,
+        "impressions": 463,
+        "ctr": 0.05183585313174946,
+        "position": 6.006479481641469
       },
       {
         "url": "https://heatlabs.net/tanks/t-72b",
@@ -696,9 +711,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 18,
-        "impressions": 201,
-        "ctr": 0.08955223880597014,
-        "position": 5.303482587064677
+        "impressions": 224,
+        "ctr": 0.08035714285714286,
+        "position": 5.375
       },
       {
         "url": "https://heatlabs.net/tanks/t-62ms",
@@ -711,9 +726,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 17,
-        "impressions": 597,
-        "ctr": 0.02847571189279732,
-        "position": 7.355108877721943
+        "impressions": 630,
+        "ctr": 0.026984126984126985,
+        "position": 8.13968253968254
       },
       {
         "url": "https://heatlabs.net/resources/about-us",
@@ -726,9 +741,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 16,
-        "impressions": 3177,
-        "ctr": 0.005036197670758577,
-        "position": 2.776518728360088
+        "impressions": 3254,
+        "ctr": 0.004917025199754148,
+        "position": 2.796558082360172
       },
       {
         "url": "https://heatlabs.net/steam-news/fair-play-and-clear-value",
@@ -746,6 +761,21 @@
         "position": 10.235057983942909
       },
       {
+        "url": "https://heatlabs.net/tanks/leopard-1a1b",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 14,
+        "impressions": 597,
+        "ctr": 0.023450586264656615,
+        "position": 7.201005025125628
+      },
+      {
         "url": "https://heatlabs.net/maps/aircraft-carrier",
         "status": "indexed_and_served",
         "last_crawled": null,
@@ -756,24 +786,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 13,
-        "impressions": 475,
-        "ctr": 0.02736842105263158,
-        "position": 6.625263157894737
-      },
-      {
-        "url": "https://heatlabs.net/tanks/leopard-1a1b",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 13,
-        "impressions": 531,
-        "ctr": 0.02448210922787194,
-        "position": 6.602636534839925
+        "impressions": 485,
+        "ctr": 0.026804123711340205,
+        "position": 6.674226804123712
       },
       {
         "url": "https://heatlabs.net/agents/udarnik",
@@ -786,9 +801,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 12,
-        "impressions": 159,
-        "ctr": 0.07547169811320754,
-        "position": 6.377358490566038
+        "impressions": 161,
+        "ctr": 0.07453416149068323,
+        "position": 6.391304347826087
       },
       {
         "url": "https://heatlabs.net/blog/wishlist-heatlabs-on-steam",
@@ -801,9 +816,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 11,
-        "impressions": 123,
-        "ctr": 0.08943089430894309,
-        "position": 7.455284552845528
+        "impressions": 128,
+        "ctr": 0.0859375,
+        "position": 8.375
       },
       {
         "url": "https://heatlabs.net/guides/tank-guides/bat-4m-basic-guide",
@@ -831,9 +846,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 11,
-        "impressions": 538,
-        "ctr": 0.020446096654275093,
-        "position": 7.392193308550186
+        "impressions": 545,
+        "ctr": 0.02018348623853211,
+        "position": 7.471559633027523
       },
       {
         "url": "https://heatlabs.net/playground/configurator",
@@ -845,10 +860,55 @@
         "crawl_time": null,
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
+        "clicks": 8,
+        "impressions": 182,
+        "ctr": 0.04395604395604396,
+        "position": 8.104395604395604
+      },
+      {
+        "url": "https://heatlabs.net/tanks/leopard-2k-st",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 8,
+        "impressions": 1385,
+        "ctr": 0.005776173285198556,
+        "position": 8.394945848375452
+      },
+      {
+        "url": "https://heatlabs.net/agents/fuzzer",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
         "clicks": 7,
-        "impressions": 180,
-        "ctr": 0.03888888888888889,
-        "position": 8.072222222222223
+        "impressions": 82,
+        "ctr": 0.08536585365853659,
+        "position": 2.7317073170731705
+      },
+      {
+        "url": "https://heatlabs.net/agents/gambit",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 7,
+        "impressions": 118,
+        "ctr": 0.059322033898305086,
+        "position": 4.8559322033898304
       },
       {
         "url": "https://heatlabs.net/resources/frequent-questions",
@@ -861,24 +921,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 7,
-        "impressions": 2034,
-        "ctr": 0.00344149459193707,
-        "position": 2.8200589970501477
-      },
-      {
-        "url": "https://heatlabs.net/agents/fuzzer",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 6,
-        "impressions": 70,
-        "ctr": 0.08571428571428572,
-        "position": 2.7857142857142856
+        "impressions": 2042,
+        "ctr": 0.0034280117531831538,
+        "position": 2.8168462291870715
       },
       {
         "url": "https://heatlabs.net/announcements/game-name-released",
@@ -911,36 +956,6 @@
         "position": 4.815789473684211
       },
       {
-        "url": "https://heatlabs.net/tanks/leopard-2k-st",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 6,
-        "impressions": 1071,
-        "ctr": 0.0056022408963585435,
-        "position": 8.398692810457517
-      },
-      {
-        "url": "https://heatlabs.net/agents/gambit",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 5,
-        "impressions": 109,
-        "ctr": 0.045871559633027525,
-        "position": 4.926605504587156
-      },
-      {
         "url": "https://heatlabs.net/maps/nord-oko",
         "status": "indexed_and_served",
         "last_crawled": null,
@@ -951,9 +966,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 5,
-        "impressions": 112,
-        "ctr": 0.044642857142857144,
-        "position": 5.776785714285714
+        "impressions": 117,
+        "ctr": 0.042735042735042736,
+        "position": 6.427350427350428
       },
       {
         "url": "https://heatlabs.net/news/beirut-concept-art",
@@ -996,9 +1011,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 4,
-        "impressions": 413,
-        "ctr": 0.009685230024213076,
-        "position": 12.74818401937046
+        "impressions": 421,
+        "ctr": 0.009501187648456057,
+        "position": 12.646080760095012
       },
       {
         "url": "https://heatlabs.net/playground/player-records",
@@ -1061,6 +1076,21 @@
         "position": 8.991379310344827
       },
       {
+        "url": "https://heatlabs.net/tanks/m551a1",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 4,
+        "impressions": 127,
+        "ctr": 0.031496062992125984,
+        "position": 6.78740157480315
+      },
+      {
         "url": "https://heatlabs.net/tanks/xm808-twister",
         "status": "indexed_and_served",
         "last_crawled": null,
@@ -1086,9 +1116,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 3,
-        "impressions": 88,
-        "ctr": 0.03409090909090909,
-        "position": 3.7613636363636362
+        "impressions": 165,
+        "ctr": 0.01818181818181818,
+        "position": 5.218181818181818
       },
       {
         "url": "https://heatlabs.net/blog/heat-labs-application",
@@ -1101,9 +1131,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 3,
-        "impressions": 574,
-        "ctr": 0.005226480836236934,
-        "position": 5.95993031358885
+        "impressions": 584,
+        "ctr": 0.005136986301369863,
+        "position": 5.940068493150685
       },
       {
         "url": "https://heatlabs.net/check-compare",
@@ -1131,9 +1161,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 3,
-        "impressions": 46,
-        "ctr": 0.06521739130434782,
-        "position": 4.586956521739131
+        "impressions": 50,
+        "ctr": 0.06,
+        "position": 4.720000000000001
       },
       {
         "url": "https://heatlabs.net/news/plant-defuse-mode",
@@ -1151,7 +1181,7 @@
         "position": 9.11264367816092
       },
       {
-        "url": "https://heatlabs.net/tanks/losat",
+        "url": "https://heatlabs.net/resources/contact-us",
         "status": "indexed_and_served",
         "last_crawled": null,
         "indexing_state": "INDEXED",
@@ -1161,24 +1191,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 3,
-        "impressions": 69,
-        "ctr": 0.043478260869565216,
-        "position": 6.115942028985507
-      },
-      {
-        "url": "https://heatlabs.net/tanks/m551a1",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 3,
-        "impressions": 122,
-        "ctr": 0.02459016393442623,
-        "position": 6.836065573770492
+        "impressions": 1220,
+        "ctr": 0.002459016393442623,
+        "position": 3.262295081967213
       },
       {
         "url": "https://heatlabs.net/announcements/alpha-1-announcement-1",
@@ -1271,6 +1286,21 @@
         "position": 11.5
       },
       {
+        "url": "https://heatlabs.net/maps/blossom-crash",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 2,
+        "impressions": 63,
+        "ctr": 0.031746031746031744,
+        "position": 16.158730158730158
+      },
+      {
         "url": "https://heatlabs.net/news/agent-spotlight-akira",
         "status": "indexed_and_served",
         "last_crawled": null,
@@ -1299,21 +1329,6 @@
         "impressions": 12,
         "ctr": 0.16666666666666666,
         "position": 4
-      },
-      {
-        "url": "https://heatlabs.net/resources/contact-us",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 2,
-        "impressions": 1208,
-        "ctr": 0.0016556291390728477,
-        "position": 3.244205298013245
       },
       {
         "url": "https://heatlabs.net/steam-news/heat-wrapped-2025-in-review",
@@ -1386,9 +1401,24 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 1,
-        "impressions": 120,
-        "ctr": 0.008333333333333333,
-        "position": 6.65
+        "impressions": 142,
+        "ctr": 0.007042253521126761,
+        "position": 6.725352112676056
+      },
+      {
+        "url": "https://heatlabs.net/blog/damage-calculation",
+        "status": "indexed_and_served",
+        "last_crawled": null,
+        "indexing_state": "INDEXED",
+        "coverage_state": "VALID",
+        "discovery_date": null,
+        "crawl_time": null,
+        "robots_txt_state": "ALLOWED",
+        "user_agent": "DESKTOP",
+        "clicks": 1,
+        "impressions": 13,
+        "ctr": 0.07692307692307693,
+        "position": 17.076923076923077
       },
       {
         "url": "https://heatlabs.net/blog/easter-egg-friday-01",
@@ -1479,21 +1509,6 @@
         "impressions": 15,
         "ctr": 0.06666666666666667,
         "position": 9.666666666666666
-      },
-      {
-        "url": "https://heatlabs.net/maps/blossom-crash",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 1,
-        "impressions": 46,
-        "ctr": 0.021739130434782608,
-        "position": 19.23913043478261
       },
       {
         "url": "https://heatlabs.net/maps/eden",
@@ -1761,9 +1776,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 1,
-        "impressions": 95,
-        "ctr": 0.010526315789473684,
-        "position": 6.6947368421052635
+        "impressions": 97,
+        "ctr": 0.010309278350515464,
+        "position": 7.453608247422681
       },
       {
         "url": "https://heatlabs.net/tournaments/open-alpha-2-tournament",
@@ -2021,21 +2036,6 @@
         "position": 6
       },
       {
-        "url": "https://heatlabs.net/blog/damage-calculation",
-        "status": "indexed_and_served",
-        "last_crawled": null,
-        "indexing_state": "INDEXED",
-        "coverage_state": "VALID",
-        "discovery_date": null,
-        "crawl_time": null,
-        "robots_txt_state": "ALLOWED",
-        "user_agent": "DESKTOP",
-        "clicks": 0,
-        "impressions": 9,
-        "ctr": 0,
-        "position": 22.666666666666668
-      },
-      {
         "url": "https://heatlabs.net/blog/dev-stream-questions-and-answers",
         "status": "indexed_and_served",
         "last_crawled": null,
@@ -2256,9 +2256,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 81,
+        "impressions": 96,
         "ctr": 0,
-        "position": 7.444444444444445
+        "position": 7.5625
       },
       {
         "url": "https://heatlabs.net/blog/looking-for-new-team-members",
@@ -2361,9 +2361,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 69,
+        "impressions": 71,
         "ctr": 0,
-        "position": 6.942028985507246
+        "position": 6.845070422535211
       },
       {
         "url": "https://heatlabs.net/blog/tournament-feature-blog",
@@ -2646,9 +2646,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 108,
+        "impressions": 156,
         "ctr": 0,
-        "position": 5.2407407407407405
+        "position": 5.102564102564102
       },
       {
         "url": "https://heatlabs.net/guides/general-guides",
@@ -2826,9 +2826,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 93,
+        "impressions": 94,
         "ctr": 0,
-        "position": 7.236559139784946
+        "position": 7.202127659574468
       },
       {
         "url": "https://heatlabs.net/legal/privacy-policy",
@@ -2841,9 +2841,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 163,
+        "impressions": 166,
         "ctr": 0,
-        "position": 7.245398773006135
+        "position": 7.216867469879518
       },
       {
         "url": "https://heatlabs.net/legal/project-license",
@@ -2856,9 +2856,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 69,
+        "impressions": 72,
         "ctr": 0,
-        "position": 13.55072463768116
+        "position": 13.26388888888889
       },
       {
         "url": "https://heatlabs.net/legal/project-security",
@@ -2871,9 +2871,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 6,
         "ctr": 0,
-        "position": 13.4
+        "position": 12.166666666666666
       },
       {
         "url": "https://heatlabs.net/legal/terms-of-service",
@@ -3186,9 +3186,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 11,
         "ctr": 0,
-        "position": 15.1
+        "position": 14.363636363636363
       },
       {
         "url": "https://heatlabs.net/maps/nexus-dam",
@@ -3216,9 +3216,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 40,
+        "impressions": 65,
         "ctr": 0,
-        "position": 8.975
+        "position": 7.6461538461538465
       },
       {
         "url": "https://heatlabs.net/maps/project-phoenix",
@@ -4086,9 +4086,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 9,
         "ctr": 0,
-        "position": 16.166666666666664
+        "position": 11.333333333333334
       },
       {
         "url": "https://heatlabs.net/playground/strategy-planner",
@@ -4176,9 +4176,9 @@
         "robots_txt_state": "ALLOWED",
         "user_agent": "DESKTOP",
         "clicks": 0,
-        "impressions": 560,
+        "impressions": 567,
         "ctr": 0,
-        "position": 2.8464285714285715
+        "position": 2.8536155202821867
       },
       {
         "url": "https://heatlabs.net/steam-news/announcing-the-heat-creators-contest",
@@ -4449,7 +4449,7 @@
         "is_pending": false,
         "is_sitemaps_index": false,
         "type": "sitemap",
-        "last_downloaded": "2026-11-28T00:00:34.540Z",
+        "last_downloaded": "2026-12-08T03:36:32.470Z",
         "warnings": "0",
         "errors": "0"
       },
@@ -4549,7 +4549,7 @@
         "is_pending": false,
         "is_sitemaps_index": false,
         "type": "sitemap",
-        "last_downloaded": "2026-11-26T12:12:51.949Z",
+        "last_downloaded": "2026-12-05T03:18:14.206Z",
         "warnings": "0",
         "errors": "0"
       },
