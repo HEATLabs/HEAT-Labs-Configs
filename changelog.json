@@ -1,6 +1,219 @@
 {
   "updates": [
     {
+      "version": "0.7.355",
+      "date": "2026-12-08",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #591",
+      "description": "Full patch notes for Update v0.7.355 (#591), detailing all changes made on 08 December, 2026.",
+      "added": [
+        "HD and SD models added for the M60A3E2",
+        "New model added for the Leopard 1A6A1",
+        "Website hangar added to the model development project",
+        "GLB models transferred to the development project",
+        "One new meme video added to the media library"
+      ],
+      "changed": [
+        "Guide section data updated to display relevant sections on map pages",
+        "Meme index updated with five new videos",
+        "Four video memes converted to WebM format",
+        "M1E1 model name updated",
+        "Tank model paths updated for four tanks",
+        "Model asset naming standardized for the affected tank"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Corrected two incorrect model paths",
+        "Fixed an incorrect standard name in a tank model path",
+        "Corrected the standard name in the corresponding tank model file"
+      ]
+    },
+    {
+      "version": "0.7.340",
+      "date": "2026-12-07",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #590",
+      "description": "Full patch notes for Update v0.7.340 (#590), detailing all changes made on 07 December, 2026.",
+      "added": [
+        "New guide post added to the website",
+        "Two new meme images added to the media library",
+        "New guide image card added",
+        "New agent image assets added",
+        "LOSAT description and summary content added to the database"
+      ],
+      "changed": [
+        "Meme index updated with two new images",
+        "LOSAT title and description updated on the website"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Corrected an incorrect tank icon path in the configuration files",
+        "Fixed incorrect icon paths for two tanks on the website",
+        "Fixed incorrect icon paths for two tanks in the website development files"
+      ]
+    },
+    {
+      "version": "0.7.329",
+      "date": "2026-12-06",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #589",
+      "description": "Full patch notes for Update v0.7.329 (#589), detailing all changes made on 06 December, 2026.",
+      "added": [
+        "Three new meme images added to the media library",
+        "One additional meme added to the media library",
+        "Complete set of tank module icons added",
+        "63 new tank ability icons added",
+        "Missing tank ability icons and videos added",
+        "New role ability icons and video assets added",
+        "Complete role ability descriptions added to the database",
+        "Missing video assets added for tank abilities",
+        "Placeholder support added for role ability data across all tanks"
+      ],
+      "changed": [
+        "LOSAT statistics updated",
+        "Perks, game modes, and tank mission data updated",
+        "Module placeholder paths reorganized and standardized",
+        "Tank data updated with new icon and video asset paths",
+        "Firing mode icon paths updated across all tanks",
+        "Role ability data updated with corresponding icon and video paths",
+        "Data updated for all unreleased tanks",
+        "Outdated tank data cleaned up for four tanks",
+        "Tank page logic updated to support role abilities",
+        "Placeholder image dimensions adjusted",
+        "Tank ability icons updated, including seven existing assets",
+        "Module icons moved to a temporary placeholder path",
+        "Firing mode icons moved into their dedicated folder",
+        "Tank traits moved into their dedicated folder",
+        "All ability icons reorganized into a dedicated folder for easier asset management",
+        "Internal tool updated"
+      ],
+      "removed": [
+        "Unused and scrapped tank icons removed",
+        "Duplicate and deprecated icon assets removed",
+        "Additional unused and deprecated tank icons cleaned up",
+        "Extra firing mode icons removed",
+        "Outdated database entries removed from four tanks"
+      ],
+      "fixed": [
+        "Corrected one agent ability icon path",
+        "Fixed a missing firing mode asset path",
+        "Corrected two trait icon paths",
+        "Renamed one trait icon for consistency",
+        "Updated the module placeholder path to its correct location"
+      ]
+    },
+    {
+      "version": "0.7.294",
+      "date": "2026-12-05",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #588",
+      "description": "Full patch notes for Update v0.7.294 (#588), detailing all changes made on 05 December, 2026.",
+      "added": [
+        "Nothing was added in this update"
+      ],
+      "changed": [
+        "M1R summary texts updated with additional vehicle information",
+        "Website content related to the M1R updated"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Various spelling and wording corrections made across the website"
+      ]
+    },
+    {
+      "version": "0.7.289",
+      "date": "2026-12-04",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #587",
+      "description": "Full patch notes for Update v0.7.289 (#587), detailing all changes made on 04 December, 2026.",
+      "added": [
+        "Two new news post card images added"
+      ],
+      "changed": [
+        "News index updated with two new posts"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.285",
+      "date": "2026-12-03",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #586",
+      "description": "Full patch notes for Update v0.7.285 (#586), detailing all changes made on 03 December, 2026.",
+      "added": [
+        "New news article published on the website",
+        "New guide added to the website",
+        "New guide image added",
+        "New news card image added"
+      ],
+      "changed": [
+        "News index updated with the latest article",
+        "Guide index updated with the latest guide"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.277",
+      "date": "2026-12-02",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #585",
+      "description": "Full patch notes for Update v0.7.277 (#585), detailing all changes made on 02 December, 2026.",
+      "added": [
+        "Placeholder fields for role abilities added to all tank database entries",
+        "New news post published on the website",
+        "New news post image added",
+        "Additional news card image added"
+      ],
+      "changed": [
+        "Credit information updated for four tanks",
+        "Tank roles adjusted for 11 tanks",
+        "Project statistics refreshed",
+        "Changelog and daily commit records updated",
+        "Cloudflare traffic statistics refreshed",
+        "Google Search Console export and index data updated",
+        "News index updated with two new posts",
+        "Tank statuses updated for three tanks",
+        "Map status and featured tag updated",
+        "Agent status updated",
+        "Longshot map description updated",
+        "Game build information updated",
+        "Asset data updated for 14 tanks",
+        "Tank image asset names standardized across the project",
+        "Side gallery image names updated for all tanks",
+        "Tank database asset references synchronized with the new naming convention",
+        "Map page logic updated with corrected placeholder image naming",
+        "Tank website and development pages updated to use standardized image asset names",
+        "One internal tool's Git ignore configuration updated"
+      ],
+      "removed": [
+        "Deprecated and unused tank image assets removed",
+        "32 upscaled tank images removed",
+        "Leftover AI upscaling warning removed from the website development files"
+      ],
+      "fixed": [
+        "Corrected ALVT tank images",
+        "Fixed image asset names for 22 tank images",
+        "Fixed three tank image assets in a follow-up asset correction",
+        "Corrected tank image asset naming inconsistencies across the project"
+      ]
+    },
+    {
       "version": "0.7.247",
       "date": "2026-12-01",
       "author": "HEAT Labs Team",
