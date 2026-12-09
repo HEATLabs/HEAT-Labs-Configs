@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T19:31:15.116803",
+    "last_updated": "2026-12-09T18:08:14.302449",
     "total_records": 30,
     "date_range": {
       "start": "2025-12-01",
-      "end": "2026-11-30"
+      "end": "2026-12-08"
     },
-    "total_days": 365
+    "total_days": 373
   },
   "daily_data": [
     {
@@ -2426,14 +2426,14 @@
     },
     {
       "date_iso": "2026-11-11",
-      "total_data_served": -1646962822,
+      "total_data_served": 2648004474,
       "data_cached": 932747112,
       "total_requests": 51717,
       "unique_visitors": 1988
     },
     {
       "date_iso": "2026-11-12",
-      "total_data_served": -1770835443,
+      "total_data_served": 2524131853,
       "data_cached": 514055262,
       "total_requests": 43533,
       "unique_visitors": 2694
@@ -2475,102 +2475,158 @@
     },
     {
       "date_iso": "2026-11-18",
-      "total_data_served": 1635262383,
-      "data_cached": 341372152,
-      "total_requests": 39445,
+      "total_data_served": 1888378205,
+      "data_cached": 657112499,
+      "total_requests": 51947,
       "unique_visitors": 2355
     },
     {
       "date_iso": "2026-11-19",
-      "total_data_served": 1555993460,
-      "data_cached": 557970164,
-      "total_requests": 33195,
+      "total_data_served": 1635262383,
+      "data_cached": 341372152,
+      "total_requests": 39445,
       "unique_visitors": 2452
     },
     {
       "date_iso": "2026-11-20",
-      "total_data_served": 1942289434,
-      "data_cached": 567901891,
-      "total_requests": 35978,
+      "total_data_served": 1555993460,
+      "data_cached": 557970164,
+      "total_requests": 33195,
       "unique_visitors": 2432
     },
     {
       "date_iso": "2026-11-21",
-      "total_data_served": 1996338515,
-      "data_cached": 784778593,
-      "total_requests": 36754,
+      "total_data_served": 1942289434,
+      "data_cached": 567901891,
+      "total_requests": 35978,
       "unique_visitors": 2636
     },
     {
       "date_iso": "2026-11-22",
-      "total_data_served": 1813435088,
-      "data_cached": 623818270,
-      "total_requests": 39601,
+      "total_data_served": 1996338515,
+      "data_cached": 784778593,
+      "total_requests": 36754,
       "unique_visitors": 2236
     },
     {
       "date_iso": "2026-11-23",
-      "total_data_served": 1686458947,
-      "data_cached": 581661435,
-      "total_requests": 35722,
+      "total_data_served": 1813435088,
+      "data_cached": 623818270,
+      "total_requests": 39601,
       "unique_visitors": 2640
     },
     {
       "date_iso": "2026-11-24",
-      "total_data_served": 1724218788,
-      "data_cached": 355668192,
-      "total_requests": 37867,
+      "total_data_served": 1686458947,
+      "data_cached": 581661435,
+      "total_requests": 35722,
       "unique_visitors": 2236
     },
     {
       "date_iso": "2026-11-25",
-      "total_data_served": 1802342738,
-      "data_cached": 464974145,
-      "total_requests": 40407,
+      "total_data_served": 1724218788,
+      "data_cached": 355668192,
+      "total_requests": 37867,
       "unique_visitors": 2357
     },
     {
       "date_iso": "2026-11-26",
-      "total_data_served": 1843169080,
-      "data_cached": 635617198,
-      "total_requests": 37453,
+      "total_data_served": 1802342738,
+      "data_cached": 464974145,
+      "total_requests": 40407,
       "unique_visitors": 2392
     },
     {
       "date_iso": "2026-11-27",
-      "total_data_served": 1684971598,
-      "data_cached": 692572289,
-      "total_requests": 34255,
+      "total_data_served": 1843169080,
+      "data_cached": 635617198,
+      "total_requests": 37453,
       "unique_visitors": 2793
     },
     {
       "date_iso": "2026-11-28",
-      "total_data_served": 1608070056,
-      "data_cached": 588687703,
-      "total_requests": 41542,
+      "total_data_served": 1684971598,
+      "data_cached": 692572289,
+      "total_requests": 34255,
       "unique_visitors": 2483
     },
     {
       "date_iso": "2026-11-29",
-      "total_data_served": 1674975762,
-      "data_cached": 557812525,
-      "total_requests": 40766,
+      "total_data_served": 1608070056,
+      "data_cached": 588687703,
+      "total_requests": 41542,
       "unique_visitors": 2427
     },
     {
       "date_iso": "2026-11-30",
+      "total_data_served": 1674975762,
+      "data_cached": 557812525,
+      "total_requests": 40766,
+      "unique_visitors": 2418
+    },
+    {
+      "date_iso": "2026-12-01",
       "total_data_served": 1780295580,
       "data_cached": 633691733,
       "total_requests": 38751,
-      "unique_visitors": 2418
+      "unique_visitors": 2581
+    },
+    {
+      "date_iso": "2026-12-02",
+      "total_data_served": 2715953093,
+      "data_cached": 742012185,
+      "total_requests": 55052,
+      "unique_visitors": 2667
+    },
+    {
+      "date_iso": "2026-12-03",
+      "total_data_served": 3041167245,
+      "data_cached": 855936475,
+      "total_requests": 55096,
+      "unique_visitors": 2799
+    },
+    {
+      "date_iso": "2026-12-04",
+      "total_data_served": 2047731346,
+      "data_cached": 638492143,
+      "total_requests": 50395,
+      "unique_visitors": 3269
+    },
+    {
+      "date_iso": "2026-12-05",
+      "total_data_served": 2399827897,
+      "data_cached": 691375801,
+      "total_requests": 51578,
+      "unique_visitors": 3053
+    },
+    {
+      "date_iso": "2026-12-06",
+      "total_data_served": 2596169825,
+      "data_cached": 668776813,
+      "total_requests": 51800,
+      "unique_visitors": 2416
+    },
+    {
+      "date_iso": "2026-12-07",
+      "total_data_served": 2608893667,
+      "data_cached": 878648307,
+      "total_requests": 53396,
+      "unique_visitors": 2785
+    },
+    {
+      "date_iso": "2026-12-08",
+      "total_data_served": 3221031997,
+      "data_cached": 1195239792,
+      "total_requests": 58303,
+      "unique_visitors": 2734
     }
   ],
   "totals": {
     "all_time": {
-      "data_served_gb": 140.64,
-      "data_cached_gb": 31.46,
-      "total_requests": 17737798,
-      "total_visitors": 772005
+      "data_served_gb": 169.74,
+      "data_cached_gb": 37.79,
+      "total_requests": 18165365,
+      "total_visitors": 794309
     },
     "monthly": {
       "2025-12": {
@@ -2640,10 +2696,16 @@
         "visitors": 76468
       },
       "2026-11": {
-        "data_served_gb": 44.76,
-        "data_cached_gb": 19.38,
-        "requests": 1195475,
+        "data_served_gb": 53.46,
+        "data_cached_gb": 19.41,
+        "requests": 1208671,
         "visitors": 70305
+      },
+      "2026-12": {
+        "data_served_gb": 20.41,
+        "data_cached_gb": 6.3,
+        "requests": 414371,
+        "visitors": 22304
       }
     }
   }
