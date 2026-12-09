@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "total_pages": 162,
+    "total_pages": 163,
     "source_file": "page-data.xlsx",
-    "export_timestamp": "2026-11-25T13:07:43.428449"
+    "export_timestamp": "2026-12-09T17:34:51.415374"
   },
   "pages": [
     {
@@ -107,6 +107,13 @@
       "url": "https://heatlabs.net/agents/kent",
       "gsc_status": "PENDING",
       "g_api_status": "INDEXED",
+      "https_status": "UNKNOWN",
+      "breadcrumb_status": "UNKNOWN"
+    },
+    {
+      "url": "https://heatlabs.net/agents/kira",
+      "gsc_status": "PENDING",
+      "g_api_status": "PENDING",
       "https_status": "UNKNOWN",
       "breadcrumb_status": "UNKNOWN"
     },
@@ -629,6 +636,13 @@
       "breadcrumb_status": "UNKNOWN"
     },
     {
+      "url": "https://heatlabs.net/maps/ballistic-range",
+      "gsc_status": "PENDING",
+      "g_api_status": "PENDING",
+      "https_status": "UNKNOWN",
+      "breadcrumb_status": "UNKNOWN"
+    },
+    {
       "url": "https://heatlabs.net/maps/blossom-crash",
       "gsc_status": "INDEXED",
       "g_api_status": "INDEXED",
@@ -658,6 +672,13 @@
     },
     {
       "url": "https://heatlabs.net/maps/inferno-halloween",
+      "gsc_status": "PENDING",
+      "g_api_status": "PENDING",
+      "https_status": "UNKNOWN",
+      "breadcrumb_status": "UNKNOWN"
+    },
+    {
+      "url": "https://heatlabs.net/maps/military-training",
       "gsc_status": "PENDING",
       "g_api_status": "PENDING",
       "https_status": "UNKNOWN",
@@ -1124,40 +1145,26 @@
       "g_api_status": "PENDING",
       "https_status": "UNKNOWN",
       "breadcrumb_status": "UNKNOWN"
-    },
-    {
-      "url": "https://heatlabs.net/maps/ballistic-range",
-      "gsc_status": "PENDING",
-      "g_api_status": "PENDING",
-      "https_status": "UNKNOWN",
-      "breadcrumb_status": "UNKNOWN"
-    },
-    {
-      "url": "https://heatlabs.net/maps/military-training",
-      "gsc_status": "PENDING",
-      "g_api_status": "PENDING",
-      "https_status": "UNKNOWN",
-      "breadcrumb_status": "UNKNOWN"
     }
   ],
   "statistics": {
     "google_index_data": {
-      "pending": 85,
+      "pending": 86,
       "not_indexed": 0,
       "indexed": 77
     },
     "google_api_status": {
-      "pending": 56,
+      "pending": 57,
       "not_indexed": 0,
       "indexed": 106
     },
     "https_page_status": {
-      "unknown": 134,
+      "unknown": 135,
       "not_https": 0,
       "https": 28
     },
     "breadcrumb_status": {
-      "unknown": 134,
+      "unknown": 135,
       "invalid": 0,
       "valid": 28
     }
