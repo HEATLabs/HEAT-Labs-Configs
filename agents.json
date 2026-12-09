@@ -576,6 +576,37 @@
           "slug": "t-72sh"
         }
       ]
+    },
+    {
+      "id": 15,
+      "state": "displayed",
+      "name": "Kira",
+      "slug": "kira",
+      "status": "To Be Released",
+      "featured": false,
+      "image": "https://cdn7.heatlabs.net/agents/kira/kira_banner.webp",
+      "image_cn": "",
+      "image_extralarge": "https://cdn7.heatlabs.net/agents/kira/kira_extralarge.webp",
+      "image_extralarge_cn": "",
+      "image_large": "https://cdn7.heatlabs.net/agents/kira/kira_large.webp",
+      "image_large_cn": "",
+      "image_big": "https://cdn7.heatlabs.net/agents/kira/kira_big.webp",
+      "image_big_cn": "",
+      "image_medium": "https://cdn7.heatlabs.net/agents/kira/kira_medium.webp",
+      "image_medium_cn": "",
+      "perks": "https://cdn2.heatlabs.net/game-data/perks.json",
+      "specialty": "Unknown Ability",
+      "description": "Unknown Ability Description",
+      "trait": "Unknown Trait",
+      "trait_description": "Trait Description Unavailable",
+      "story": "This agent is not documented. Statistics, details, and player feedback will be added once it's fully documented.",
+      "gallery": {
+        "image_1": "https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp",
+        "image_2": "https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp",
+        "image_3": "https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp",
+        "image_4": "https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp"
+      },
+      "compatibleTanks": []
     }
   ]
 }
