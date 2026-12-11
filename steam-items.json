@@ -1,148 +1,113 @@
 {
-  "items": {
-    "heat_labs_founder": {
-      "name": "Founder Token",
-      "description": "PLACEHOLDER",
-      "appid": 4318510,
-      "contextid": "2",
-      "defindex": 7006,
-      "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_founder.png",
-      "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_founder_large.png",
-      "name_color": "FE1715",
-      "item_schema_type": "token",
-      "item_quality": 6,
-      "rarity": "Founder",
-      "attributes": {
-        "account_bound": true,
-        "tradable": false,
-        "marketable": false,
-        "giftable": false,
-        "stackable": false
-      },
-      "flags": {
-        "restriction": "admin_controlled"
-      }
-    },
-    "heat_labs_team": {
-      "name": "Team Token",
-      "description": "Awarded to official team members who help build, maintain, and steer HEAT Labs. This token marks those directly involved in development, writing, content creation, and the long-term direction of HEAT Labs.",
-      "appid": 4318510,
-      "contextid": "2",
-      "defindex": 7005,
-      "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_team.png",
-      "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_team_large.png",
-      "name_color": "FF8300",
-      "item_schema_type": "token",
-      "item_quality": 5,
-      "rarity": "Team",
-      "attributes": {
-        "account_bound": true,
-        "tradable": false,
-        "marketable": false,
-        "giftable": false,
-        "stackable": false
-      },
-      "flags": {
-        "restriction": "admin_controlled"
-      }
-    },
-    "heat_labs_supporters": {
-      "name": "Supporter Token",
-      "description": "Granted to supporters and donors who help keep the project alive. This token recognizes those who contribute financially to HEAT Labs and allow us to keep doing what we do.",
-      "appid": 4318510,
-      "contextid": "2",
-      "defindex": 7004,
-      "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_supporter.png",
-      "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_supporter_large.png",
-      "name_color": "9B59B6",
-      "item_schema_type": "token",
-      "item_quality": 4,
-      "rarity": "Supporter",
-      "attributes": {
-        "account_bound": true,
-        "tradable": false,
-        "marketable": false,
-        "giftable": false,
-        "stackable": false
-      },
-      "flags": {
-        "restriction": "admin_controlled"
-      }
-    },
-    "heat_labs_contributors": {
-      "name": "Contributor Token",
-      "description": "Awarded to contributors who provide meaningful input to HEAT Labs and its content. This token represents hands-on contributions that help improve and expand the project.",
-      "appid": 4318510,
-      "contextid": "2",
-      "defindex": 7003,
-      "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_contributor.png",
-      "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_contributor_large.png",
-      "name_color": "2ECC71",
-      "item_schema_type": "token",
-      "item_quality": 3,
-      "rarity": "Contributor",
-      "attributes": {
-        "account_bound": true,
-        "tradable": false,
-        "marketable": false,
-        "giftable": false,
-        "stackable": false
-      },
-      "flags": {
-        "restriction": "admin_controlled"
-      }
-    },
-    "heat_labs_mod_maker": {
-      "name": "Mod Maker Token",
-      "description": "PLACEHOLDER",
-      "appid": 4318510,
-      "contextid": "2",
-      "defindex": 7002,
-      "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_mod_maker.png",
-      "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_mod_maker_large.png",
-      "name_color": "3498DB",
-      "item_schema_type": "token",
-      "item_quality": 2,
-      "rarity": "Mod Maker",
-      "attributes": {
-        "account_bound": true,
-        "tradable": false,
-        "marketable": false,
-        "giftable": false,
-        "stackable": false
-      },
-      "flags": {
-        "restriction": "admin_controlled"
-      }
-    },
-    "heat_labs_creators": {
-      "name": "Creator Token",
-      "description": "Awarded to featured content creators whose work is showcased on HEAT Labs. This token recognizes creators who help grow the community through videos, streams, guides, or other media.",
-      "appid": 4318510,
-      "contextid": "2",
-      "defindex": 7001,
-      "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_content_creator.png",
-      "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_content_creator_large.png",
-      "name_color": "E74C3C",
-      "item_schema_type": "token",
-      "item_quality": 1,
-      "rarity": "Creator",
-      "attributes": {
-        "account_bound": true,
-        "tradable": false,
-        "marketable": false,
-        "giftable": false,
-        "stackable": false
-      },
-      "flags": {
-        "restriction": "admin_controlled"
-      }
-    }
-  },
-  "defaults": {
     "appid": 4318510,
-    "contextid": "2",
-    "currency": "USD",
-    "item_schema_type": "token"
-  }
+    "items": [
+        {
+            "itemdefid": 7001,
+            "type": "item",
+            "name": "Founder Token",
+            "description": "Awarded to the original founders of HEAT Labs. This token recognizes the individuals who established the project and helped shape its foundation.",
+            "display_type": "Founder",
+            "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_founder.png",
+            "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_founder_large.png",
+            "name_color": "FE1715",
+            "tradable": false,
+            "marketable": false,
+            "auto_stack": false,
+            "granted_manually": true,
+            "store_hidden": true,
+            "hidden": false,
+            "rarity": "Founder",
+            "item_quality": 1
+        },
+        {
+            "itemdefid": 7002,
+            "type": "item",
+            "name": "Team Token",
+            "description": "Awarded to official team members who help build, maintain, and steer HEAT Labs. This token marks those directly involved in development, writing, content creation, and the long-term direction of HEAT Labs.",
+            "display_type": "Team",
+            "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_team.png",
+            "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_team_large.png",
+            "name_color": "FF8300",
+            "tradable": false,
+            "marketable": false,
+            "auto_stack": false,
+            "granted_manually": true,
+            "store_hidden": true,
+            "hidden": false,
+            "rarity": "Team",
+            "item_quality": 2
+        },
+        {
+            "itemdefid": 7003,
+            "type": "item",
+            "name": "Supporter Token",
+            "description": "Granted to supporters and donors who help keep the project alive. This token recognizes those who contribute financially to HEAT Labs and allow us to keep doing what we do.",
+            "display_type": "Supporter",
+            "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_supporter.png",
+            "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_supporter_large.png",
+            "name_color": "9B59B6",
+            "tradable": false,
+            "marketable": false,
+            "auto_stack": false,
+            "granted_manually": true,
+            "store_hidden": true,
+            "hidden": false,
+            "rarity": "Supporter",
+            "item_quality": 3
+        },
+        {
+            "itemdefid": 7004,
+            "type": "item",
+            "name": "Contributor Token",
+            "description": "Awarded to contributors who provide meaningful input to HEAT Labs and its content. This token represents hands-on contributions that help improve and expand the project.",
+            "display_type": "Contributor",
+            "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_contributor.png",
+            "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_contributor_large.png",
+            "name_color": "2ECC71",
+            "tradable": false,
+            "marketable": false,
+            "auto_stack": false,
+            "granted_manually": true,
+            "store_hidden": true,
+            "hidden": false,
+            "rarity": "Contributor",
+            "item_quality": 4
+        },
+        {
+            "itemdefid": 7005,
+            "type": "item",
+            "name": "Mod Maker Token",
+            "description": "Awarded to creators of community-made modifications and custom content recognized by HEAT Labs. This token acknowledges the work that helps expand the HEAT Labs ecosystem.",
+            "display_type": "Mod Maker",
+            "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_mod_maker.png",
+            "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_mod_maker_large.png",
+            "name_color": "3498DB",
+            "tradable": false,
+            "marketable": false,
+            "auto_stack": false,
+            "granted_manually": true,
+            "store_hidden": true,
+            "hidden": false,
+            "rarity": "Mod Maker",
+            "item_quality": 5
+        },
+        {
+            "itemdefid": 7006,
+            "type": "item",
+            "name": "Creator Token",
+            "description": "Awarded to featured content creators whose work is showcased on HEAT Labs. This token recognizes creators who help grow the community through videos, streams, guides, or other media.",
+            "display_type": "Creator",
+            "icon_url": "https://cdn16.heatlabs.net/artwork/item-assets/token_content_creator.png",
+            "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-assets/token_content_creator_large.png",
+            "name_color": "E74C3C",
+            "tradable": false,
+            "marketable": false,
+            "auto_stack": false,
+            "granted_manually": true,
+            "store_hidden": true,
+            "hidden": false,
+            "rarity": "Creator",
+            "item_quality": 6
+        }
+    ]
 }
