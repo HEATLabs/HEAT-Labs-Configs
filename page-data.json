@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "total_pages": 163,
+    "total_pages": 164,
     "source_file": "page-data.xlsx",
-    "export_timestamp": "2026-12-09T17:34:51.415374"
+    "export_timestamp": "2026-12-14T00:54:32.527367"
   },
   "pages": [
     {
@@ -434,6 +434,13 @@
     },
     {
       "url": "https://heatlabs.net/blog/potential-campaign-mode",
+      "gsc_status": "PENDING",
+      "g_api_status": "PENDING",
+      "https_status": "UNKNOWN",
+      "breadcrumb_status": "UNKNOWN"
+    },
+    {
+      "url": "https://heatlabs.net/blog/steam-item-store",
       "gsc_status": "PENDING",
       "g_api_status": "PENDING",
       "https_status": "UNKNOWN",
@@ -1149,22 +1156,22 @@
   ],
   "statistics": {
     "google_index_data": {
-      "pending": 86,
+      "pending": 87,
       "not_indexed": 0,
       "indexed": 77
     },
     "google_api_status": {
-      "pending": 57,
+      "pending": 58,
       "not_indexed": 0,
       "indexed": 106
     },
     "https_page_status": {
-      "unknown": 135,
+      "unknown": 136,
       "not_https": 0,
       "https": 28
     },
     "breadcrumb_status": {
-      "unknown": 135,
+      "unknown": 136,
       "invalid": 0,
       "valid": 28
     }
