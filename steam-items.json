@@ -117,7 +117,7 @@
             "display_type": "Bronze Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-bronze.png",
             "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-bronze_large.png",
-            "name_color": "PLACEHOLDER",
+            "name_color": "CA8566",
             "tradable": false,
             "marketable": false,
             "auto_stack": false,
@@ -137,7 +137,7 @@
             "display_type": "Silver Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-silver.png",
             "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-silver_large.png",
-            "name_color": "PLACEHOLDER",
+            "name_color": "DBDBDC",
             "tradable": false,
             "marketable": false,
             "auto_stack": false,
@@ -157,7 +157,7 @@
             "display_type": "Gold Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-gold.png",
             "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-gold_large.png",
-            "name_color": "PLACEHOLDER",
+            "name_color": "B8790B",
             "tradable": false,
             "marketable": false,
             "auto_stack": false,
@@ -170,26 +170,6 @@
             "item_quality": 9
         },
         {
-            "itemdefid": 7096,
-            "type": "item",
-            "name": "Platinum Medal",
-            "description": "PLACEHOLDER",
-            "display_type": "Platinum Supporter",
-            "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-platinum.png",
-            "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-platinum_large.png",
-            "name_color": "PLACEHOLDER",
-            "tradable": false,
-            "marketable": false,
-            "auto_stack": false,
-            "granted_manually": false,
-            "purchase_limit": 1,
-            "price_category": "1;VLV1500",
-            "store_hidden": false,
-            "hidden": false,
-            "rarity": "Platinum Medal",
-            "item_quality": 10
-        },
-        {
             "itemdefid": 7094,
             "type": "item",
             "name": "Emerald Medal",
@@ -197,7 +177,7 @@
             "display_type": "Emerald Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-emerald.png",
             "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-emerald_large.png",
-            "name_color": "PLACEHOLDER",
+            "name_color": "2BAA72",
             "tradable": false,
             "marketable": false,
             "auto_stack": false,
@@ -207,7 +187,7 @@
             "store_hidden": false,
             "hidden": false,
             "rarity": "Emerald Medal",
-            "item_quality": 11
+            "item_quality": 10
         },
         {
             "itemdefid": 7095,
@@ -217,7 +197,7 @@
             "display_type": "Diamond Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-diamond.png",
             "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-diamond_large.png",
-            "name_color": "PLACEHOLDER",
+            "name_color": "C3B3FF",
             "tradable": false,
             "marketable": false,
             "auto_stack": false,
@@ -227,7 +207,7 @@
             "store_hidden": false,
             "hidden": false,
             "rarity": "Diamond Medal",
-            "item_quality": 12
+            "item_quality": 11
         }
     ]
 }
