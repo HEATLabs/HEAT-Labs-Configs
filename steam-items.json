@@ -112,8 +112,8 @@
         {
             "itemdefid": 7091,
             "type": "item",
-            "name": "Bronze Medal",
-            "description": "A little something to show your support for HEAT Labs. Every time you start HEAT Labs, your medal will be proudly displayed. If you own multiple medals, only your highest-tier medal will make an appearance. Every collection has to start somewhere, and we're glad yours started here.",
+            "name": "Bronze Supporter Medal",
+            "description": "A little something to show your support for HEAT Labs. Every time you start HEAT Labs, your medal will be proudly displayed. If you own multiple medals, only your highest-tier medal will make an appearance. Every collection has to start somewhere, we're glad yours started here.",
             "display_type": "Bronze Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-bronze.png",
             "icon_url_large": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-bronze_large.png",
@@ -133,7 +133,7 @@
         {
             "itemdefid": 7092,
             "type": "item",
-            "name": "Silver Medal",
+            "name": "Silver Supporter Medal",
             "description": "A silver token of appreciation for supporting HEAT Labs. Your medal will be displayed every time you start HEAT Labs. If you own multiple medals, only your highest-tier medal will be shown. A step up from bronze. We're not keeping score, though.",
             "display_type": "Silver Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-silver.png",
@@ -154,7 +154,7 @@
         {
             "itemdefid": 7093,
             "type": "item",
-            "name": "Gold Medal",
+            "name": "Gold Supporter Medal",
             "description": "A golden show of support for HEAT Labs. Your medal will be displayed every time you start HEAT Labs. If you own multiple medals, only your highest-tier medal will be shown. Shiny, isn't it? A little gold looks good on you.",
             "display_type": "Gold Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-gold.png",
@@ -175,7 +175,7 @@
         {
             "itemdefid": 7094,
             "type": "item",
-            "name": "Emerald Medal",
+            "name": "Emerald Supporter Medal",
             "description": "A rare green addition to your collection and a generous show of support for HEAT Labs. Your medal will be displayed every time you start HEAT Labs. If you own multiple medals, only your highest-tier medal will be shown. Turns out the grass really is greener on this side.",
             "display_type": "Emerald Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-emerald.png",
@@ -196,7 +196,7 @@
         {
             "itemdefid": 7095,
             "type": "item",
-            "name": "Diamond Medal",
+            "name": "Diamond Supporter Medal",
             "description": "The crown jewel of the HEAT Labs Medal Collection. A diamond-tier show of support for the project. Your medal will be displayed every time you start HEAT Labs. Well, you've certainly gone all in. We're not sure we deserve it, but we're certainly grateful.",
             "display_type": "Diamond Supporter",
             "icon_url": "https://cdn16.heatlabs.net/artwork/item-store-assets/medal-diamond.png",
