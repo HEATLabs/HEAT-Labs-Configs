@@ -1,6 +1,189 @@
 {
   "updates": [
     {
+      "version": "0.7.463",
+      "date": "2026-12-13",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #596",
+      "description": "Full patch notes for Update v0.7.463 (#596), detailing all changes made on 13 December, 2026.",
+      "added": [
+        "Work-in-progress Steam Item Store configuration added",
+        "Complete set of Steam Item Store assets added for all supporter tiers",
+        "New Discord Shop assets added, including transparent versions",
+        "Two new meme images added to the media library",
+        "New blog post image added",
+        "Item Store tags added to the Steam item configuration",
+        "Name colors added for the latest batch of Steam items",
+        "Two new meme entries added to the meme index"
+      ],
+      "changed": [
+        "Final Steam Item Store names refined",
+        "Steam Item Store pricing tiers adjusted",
+        "Steam item quality fields updated to match the new configuration",
+        "Steam item index descriptions and formatting refined",
+        "Steam Store page description updated",
+        "Steam Item Store assets renamed to follow the standard naming convention",
+        "Meme index updated with two new images and formatting improvements",
+        "Work-in-progress blog post added to the website and sitemap",
+        "Steam Item Store token configuration and related entries updated"
+      ],
+      "removed": [
+        "Deprecated Discord Shop assets removed",
+        "Unused Linux and SteamOS system requirements removed from the Steam Store assets"
+      ],
+      "fixed": [
+        "Incorrect file type corrected for a newly added blog post image",
+        "Minor typo corrected in the configuration files",
+        "Steam Item Store pricing tier configuration corrected"
+      ]
+    },
+    {
+      "version": "0.7.441",
+      "date": "2026-12-12",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #595",
+      "description": "Full patch notes for Update v0.7.441 (#595), detailing all changes made on 12 December, 2026.",
+      "added": [
+        "New UI version of the Steam Token Issuer tool added to the internal tools collection",
+        "New Steam Item Store background asset added",
+        "New Steam Workshop banner asset added",
+        "One new meme image added to the media library"
+      ],
+      "changed": [
+        "Two Steam item descriptions refined",
+        "Main Steam Token Issuer tool renamed",
+        "Steam inventory logo resized for improved presentation",
+        "Meme index updated with the latest image"
+      ],
+      "removed": [
+        "Two placeholder Steam Item Store assets removed"
+      ],
+      "fixed": [
+        "Issue in the Steam Token Issuer tool corrected"
+      ]
+    },
+    {
+      "version": "0.7.431",
+      "date": "2026-12-11",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #594",
+      "description": "Full patch notes for Update v0.7.431 (#594), detailing all changes made on 11 December, 2026.",
+      "added": [
+        "Public M1 Railgun models added to the models collection",
+        "New M1 Railgun GLB models added to the development collection",
+        "Internal copy of the Steam Item Issuer tool added",
+        "One new meme image added to the media library"
+      ],
+      "changed": [
+        "M1 Railgun model paths updated in the configuration files",
+        "Steam item index structure refined",
+        "Git ignore configuration updated",
+        "Meme index updated with the latest image"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Steam item index structure corrected"
+      ]
+    },
+    {
+      "version": "0.7.421",
+      "date": "2026-12-10",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #593",
+      "description": "Full patch notes for Update v0.7.421 (#593), detailing all changes made on 10 December, 2026.",
+      "added": [
+        "New event map added to the website",
+        "One new event map image added",
+        "New news post image and news card image added",
+        "Two new meme images added to the media library",
+        "New core metrics sidebar section added to all tank pages",
+        "One new event map page added to the website",
+        "One new news post added to the website"
+      ],
+      "changed": [
+        "News index updated with the latest post",
+        "Game build data refreshed",
+        "Tracking pixel and search keyword indexes updated with the new event map",
+        "Map index updated with the latest event map",
+        "Meme index updated with two new images",
+        "Internal map tool updated",
+        "Website sitemap updated with the new event map",
+        "Tank page sidebar layout improved with the new core metrics section"
+      ],
+      "removed": [
+        "All tank metadata tags removed from tank pages"
+      ],
+      "fixed": [
+        "Incorrect ID tags corrected on one agent page",
+        "Sidebar content overflow issue fixed on tank pages"
+      ]
+    },
+    {
+      "version": "0.7.403",
+      "date": "2026-12-09",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #592",
+      "description": "Full patch notes for Update v0.7.403 (#592), detailing all changes made on 09 December, 2026.",
+      "added": [
+        "One new agent added to the agent database and website",
+        "One new guide image added",
+        "Two new news card images added",
+        "One new meme image added to the media library",
+        "Complete set of test HDRI environments added for the model viewer",
+        "Additional test HDRI environments added for lighting experiments",
+        "New test texture sets added for the model viewer",
+        "Missing texture map added",
+        "PNG versions of the test floor textures added",
+        "Sample test textures added for development",
+        "Final HDRI environment added to the model viewer",
+        "HDRI loading support added to the model viewer",
+        "Additional HDRI file loaders integrated",
+        "PBR texture support added to the model viewer",
+        "Floor texture support added to the model viewer",
+        "True shadow casting added to the model viewer",
+        "Loading animation added to the model viewer"
+      ],
+      "changed": [
+        "Project statistics and Cloudflare traffic data refreshed",
+        "Agent index updated with one new agent",
+        "Search keyword and tracking pixel indexes updated for the new agent page",
+        "Guide index updated with one new post",
+        "News index updated with two new posts",
+        "Meme index updated with two new images",
+        "Changelog and daily commit records updated",
+        "Google Search Console index and export data refreshed",
+        "Page data updated with the latest website changes",
+        "Agent image updated",
+        "Default texture filenames standardized across the model assets",
+        "Final textures and HDRI environments moved to dedicated directories",
+        "Cloudflare data processor reworked",
+        "Model viewer upgraded to a newer version of Three.js",
+        "Model viewer default PBR texture paths updated to the new locations",
+        "Default HDRI lighting intensity adjusted",
+        "Camera orbit height and starting position refined in the model viewer",
+        "Model viewer grid box updated and pan controls disabled",
+        "Shader fog adjusted to work correctly with applied floor textures",
+        "Model viewer camera angle behavior improved",
+        "Website hangar development assets updated",
+        "New agent page added to the website and development files",
+        "Website sitemap updated with the new agent page"
+      ],
+      "removed": [
+        "Unused HDRI assets from earlier testing removed",
+        "Unused model viewer texture assets removed",
+        "Outdated DDS test texture files removed",
+        "Unused development buttons removed from the model viewer",
+        "Temporary work-in-progress code snippets removed from the model viewer"
+      ],
+      "fixed": [
+        "Missing and incorrect search keywords corrected across two agent pages",
+        "Model viewer camera angle behavior corrected",
+        "Cloudflare data processor changes reverted and reapplied during development"
+      ]
+    },
+    {
       "version": "0.7.355",
       "date": "2026-12-08",
       "author": "HEAT Labs Team",
