@@ -1,40 +1,140 @@
 {
   "updates": [
     {
-      "version": "0.7.463",
+      "version": "0.7.518",
+      "date": "2026-12-16",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #599",
+      "description": "Full patch notes for Update v0.7.518 (#599), detailing all changes made on 16 December, 2026.",
+      "added": [
+        "17 new meme images added to the media library",
+        "New Matcha image added to the image collection",
+        "New map image added to the map gallery",
+        "New news card image added",
+        "New achievement added to the desktop app for visiting a page",
+        "Two new Steam achievement assets added"
+      ],
+      "changed": [
+        "Team member list updated in the HEAT Labs brand kit",
+        "Event map description updated",
+        "Blog and news indexes updated with one new post each",
+        "Game build information updated",
+        "Homepage statistics partially refreshed",
+        "Main tank images updated with newer versions without role icons",
+        "Internal Steam item issuer tools updated with medal support",
+        "Blog post publication date updated"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Corrected main image paths for two tanks",
+        "Fixed two incorrectly named main tank images",
+        "Corrected the achievement name displayed on the Game Mods page"
+      ]
+    },
+    {
+      "version": "0.7.500",
+      "date": "2026-12-15",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #598",
+      "description": "Full patch notes for Update v0.7.500 (#598), detailing all changes made on 15 December, 2026.",
+      "added": [
+        "20 new videos added to the video library",
+        "New meme images added to the media library",
+        "New news card image added",
+        "SD and HD icon assets added",
+        "New role-less tank images added to the model collection",
+        "New Discord bot status message added",
+        "Additional Discord bot messages added",
+        "Christmas module enabled across the website"
+      ],
+      "changed": [
+        "Configurator updated to automatically check for and remove a specific setting from project files",
+        "Replay Manager updated to automatically check for and remove a specific setting from project files",
+        "Discord bot status messages updated and cleaned up",
+        "Model quality switcher button added to the WIP model viewer",
+        "Model quality switcher button repositioned in the development website",
+        "Christmas module enabled in the development environment",
+        "Blog post publication dates updated"
+      ],
+      "removed": [
+        "Unused placeholder blog post pages removed",
+        "Unused placeholder guide pages removed",
+        "Scrapped test model viewer page removed",
+        "Two deprecated and work-in-progress pages removed",
+        "Duplicate Discord bot message removed"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.479",
+      "date": "2026-12-14",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #597",
+      "description": "Full patch notes for Update v0.7.479 (#597), detailing all changes made on 14 December, 2026.",
+      "added": [
+        "Six new meme images added to the media library",
+        "1,000 new sound files added to the sound library",
+        "WebP versions of all medal item assets added",
+        "Medal support added to the Configurator",
+        "Medal support added to the desktop app",
+        "Medal support added to Replay Manager"
+      ],
+      "changed": [
+        "1,800 existing sound files updated",
+        "Meme index updated with six new entries and improved wording in three existing entries",
+        "Project statistics refreshed",
+        "Changelog and daily commit records updated",
+        "Google Search Console index and export data refreshed",
+        "Cloudflare traffic data updated",
+        "Configurator updated with medal support",
+        "Desktop app updated with medal support",
+        "Replay Manager updated with medal support"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Fixed an issue in the Cloudflare traffic data processing tool"
+      ]
+    },
+    {
+      "version": "0.7.462",
       "date": "2026-12-13",
       "author": "HEAT Labs Team",
       "title": "Update Number #596",
-      "description": "Full patch notes for Update v0.7.463 (#596), detailing all changes made on 13 December, 2026.",
+      "description": "Full patch notes for Update v0.7.462 (#596), detailing all changes made on 13 December, 2026.",
       "added": [
-        "Work-in-progress Steam Item Store configuration added",
-        "Complete set of Steam Item Store assets added for all supporter tiers",
-        "New Discord Shop assets added, including transparent versions",
+        "Work-in-progress Steam item store configuration added",
+        "Complete set of Steam item assets added for all supporter tiers",
+        "New Steam item store tags added",
+        "Name colors added for the latest batch of Steam items",
         "Two new meme images added to the media library",
         "New blog post image added",
-        "Item Store tags added to the Steam item configuration",
-        "Name colors added for the latest batch of Steam items",
-        "Two new meme entries added to the meme index"
+        "New work-in-progress blog post added",
+        "New Discord Shop assets added, including transparent versions"
       ],
       "changed": [
-        "Final Steam Item Store names refined",
-        "Steam Item Store pricing tiers adjusted",
-        "Steam item quality fields updated to match the new configuration",
-        "Steam item index descriptions and formatting refined",
+        "Search keyword index, tracking pixel index, and page data files updated",
+        "Steam item store names refined",
+        "Steam item quality settings adjusted",
+        "Steam item pricing tiers updated",
+        "Steam item index formatting cleaned up",
+        "Steam item store asset filenames standardized",
         "Steam Store page description updated",
-        "Steam Item Store assets renamed to follow the standard naming convention",
-        "Meme index updated with two new images and formatting improvements",
-        "Work-in-progress blog post added to the website and sitemap",
-        "Steam Item Store token configuration and related entries updated"
+        "Meme index updated with two new entries and formatting improvements",
+        "Website sitemap updated with the new blog post"
       ],
       "removed": [
         "Deprecated Discord Shop assets removed",
-        "Unused Linux and SteamOS system requirements removed from the Steam Store assets"
+        "Unused Linux and SteamOS system requirements removed"
       ],
       "fixed": [
-        "Incorrect file type corrected for a newly added blog post image",
-        "Minor typo corrected in the configuration files",
-        "Steam Item Store pricing tier configuration corrected"
+        "Corrected the file format of a newly added blog post image",
+        "Fixed a typo in the configuration files"
       ]
     },
     {
