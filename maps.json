@@ -1373,16 +1373,16 @@
       "gamemodes": {
         "data_breach": {
           "mode_name": "Data Breach",
-          "mode_description": "The first team to destroy the enemy antenna wins, but the railgun turrets protecting it have to fall first. Taking out enemies powers your team's Airstrike.",
+          "mode_description": "Two teams race to destroy each other's antenna and intercept classified data. Take down enemy railgun turrets using Airstrikes charged by eliminating opponents. Once both turrets are destroyed, the antenna becomes vulnerable. Protect your own defenses while coordinating an attack to secure the data first.",
           "match_format": "7 VS 7",
-          "match_format_description": "The match format for {mapName} has not yet been confirmed and will be updated when official details become available.",
-          "control_points": "Unknown Control Points",
-          "control_points_description": "The number and layout of Control Points on {mapName} are currently unknown and will be added once confirmed.",
-          "max_match_time": "Unknown Time Limit",
-          "max_match_description": "The maximum match duration for {mapName} has not yet been revealed and will be updated when more information is available.",
-          "win_condition": "Unknown Win Condition",
-          "win_condition_description": "The victory conditions for {mapName} have not yet been confirmed and will be documented once details are known.",
-          "pro_tip": "Tips for {mapName} on Unknown Gamemode are currently unavailable. Check back later for useful strategies and recommendations.",
+          "match_format_description": "Data Breach on {mapName} features 7 players per team, combining coordinated attacks, defensive play, and objective-focused combat.",
+          "control_points": "2 Turrets",
+          "control_points_description": "Data Breach on {mapName} features 2 Railgun Turrets protecting each team's Antenna. Destroy both turrets to disable its APS shield and make the Antenna vulnerable to attack.",
+          "max_match_time": "15 Minutes",
+          "max_match_description": "Data Breach matches on {mapName} have a maximum duration of 15 minutes. The team that destroys the opposing Antenna first wins the match.",
+          "win_condition": "Destroy Enemy Antenna",
+          "win_condition_description": "Data Breach on {mapName} is won by the first team to destroy the opposing team's Antenna. Both defending Railgun Turrets must be destroyed before the Antenna can take damage.",
+          "pro_tip": "Coordinate your attacks and keep track of your team's Airstrike charge. Every enemy elimination adds 1 shell, and 10 shells are enough to destroy a Railgun Turret. Don't focus entirely on attacking: defend your own turrets when the enemy is preparing an Airstrike. Once both enemy turrets are down, concentrate your firepower on their Antenna before they can catch up.",
           "topDown": "https://cdn5.heatlabs.net/placeholder/imagecomingsoon.webp"
         },
         "conquest": {
