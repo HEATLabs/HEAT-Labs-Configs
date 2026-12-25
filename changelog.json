@@ -1,6 +1,254 @@
 {
   "updates": [
     {
+      "version": "0.7.643",
+      "date": "2026-12-25",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #611",
+      "description": "Full patch notes for Update v0.7.643 (#611), detailing all changes made on 25 December, 2026.",
+      "added": [
+        "New blog post published on the website",
+        "Three new blog post images added",
+        "New news post published with its accompanying image",
+        "Screenshot quality options now share a common tooltip",
+        "Two additional UI scaling options added to the model viewer",
+        "New tooltip added for the gun angle slider",
+        "Toolbar buttons standardized to their default sizing ahead of the upcoming refactor"
+      ],
+      "changed": [
+        "Blog post index updated with the latest article",
+        "Search keyword and tracking pixel indexes updated with the new blog post",
+        "News index updated with a new post",
+        "Two blog post image assets adjusted for better formatting",
+        "Blog post names synchronized across the website, search index, and tracking pixel index",
+        "Website sitemap updated with the latest blog post",
+        "Model viewer dial styling and turret dial tooltip improved",
+        "Model viewer dropdown sizing adjusted to respect UI scaling settings",
+        "Gun angle slider redesigned to match the model viewer's button styling",
+        "Feature toggle button wording improved",
+        "Model viewer toolbar button sizing standardized",
+        "Screenshot quality options now use a shared tooltip"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Incorrect blog post image asset name corrected",
+        "Disabled tracking pixel tag fixed in an older blog post",
+        "Model viewer dial buttons corrected to match the standard UI sizing",
+        "Mobile model viewer performance issue fixed when switching free camera mode on and off"
+      ]
+    },
+    {
+      "version": "0.7.619",
+      "date": "2026-12-24",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #610",
+      "description": "Full patch notes for Update v0.7.619 (#610), detailing all changes made on 24 December, 2026.",
+      "added": [
+        "New free camera keybinds menu added to the model viewer",
+        "Zoom controls added to the model viewer",
+        "UI scaling feature added to the model viewer"
+      ],
+      "changed": [
+        "Free camera keybinds optimized with additional controls",
+        "Maximum pitch angle adjusted in the model viewer",
+        "Model viewer camera controls improved"
+      ],
+      "removed": [
+        "Screenshot quality tooltips removed from the model viewer"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.611",
+      "date": "2026-12-23",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #609",
+      "description": "Full patch notes for Update v0.7.611 (#609), detailing all changes made on 23 December, 2026.",
+      "added": [
+        "Screenshot mode added to the model viewer",
+        "New Look At Me toggle added to the model viewer",
+        "Two additional scenes added to the model viewer",
+        "New test hangar scene added to the model viewer",
+        "Five test HDRI environments added for lighting experiments",
+        "New news post published with its accompanying image"
+      ],
+      "changed": [
+        "Data Breach game mode details updated for the event map",
+        "Model viewer default scene renamed to Showcase",
+        "Environment names and tooltips updated",
+        "Model viewer lighting setup and configuration improved",
+        "HDRI environment replaced with an updated lighting environment"
+      ],
+      "removed": [
+        "Unused green screen scene removed from the model viewer"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.598",
+      "date": "2026-12-22",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #608",
+      "description": "Full patch notes for Update v0.7.598 (#608), detailing all changes made on 22 December, 2026.",
+      "added": [
+        "Two new meme images added to the media library",
+        "New guide published with its accompanying image",
+        "Missing AMX 10 RC HD model file added",
+        "Special developer mode added to the model viewer"
+      ],
+      "changed": [
+        "AMX 10 RC HD model files updated in both standard and high-detail versions",
+        "AMX 10 RC model updated in the development repository",
+        "AMX 10 RC HD model path updated in the configuration files",
+        "Tank statistics refreshed for 21 tanks",
+        "Tank statistics spreadsheet updated",
+        "HEAT Labs tool updated with data for two previously missing tanks",
+        "Model viewer rigging patterns and logic improved",
+        "Guide index updated with the latest guide",
+        "Meme index updated with two new images"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.583",
+      "date": "2026-12-21",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #607",
+      "description": "Full patch notes for Update v0.7.583 (#607), detailing all changes made on 21 December, 2026.",
+      "added": [
+        "Complete free camera mode added to the model viewer",
+        "Placeholder camera mode toggle added to the model viewer",
+        "Environment switch dropdown added to the model viewer",
+        "Smooth camera reset functionality added",
+        "Future faction information added to tank pages"
+      ],
+      "changed": [
+        "M1 Railgun model files refreshed",
+        "Model viewer camera movement updated to account for camera roll",
+        "X-ray button relocated to the bottom-right corner",
+        "Context menu module updated to prevent activation inside model viewer containers"
+      ],
+      "removed": [
+        "Placeholder armor view option removed from the model quality dropdown",
+        "Deprecated code snippets removed from the model loader"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.571",
+      "date": "2026-12-20",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #606",
+      "description": "Full patch notes for Update v0.7.571 (#606), detailing all changes made on 20 December, 2026.",
+      "added": [
+        "14 new Longshot map images added to the media library",
+        "Test GLB hangar model added",
+        "Work-in-progress turret and gun controls added to the model viewer",
+        "Two new meme images added to the media library"
+      ],
+      "changed": [
+        "M60A3E2 model file updated",
+        "M60A3 GLB models replaced with updated versions",
+        "Model viewer user experience improved",
+        "Main model loader renamed",
+        "All tank pages updated to use the new model loader CSS file path",
+        "Meme index updated with two new images and corrected names for two existing images"
+      ],
+      "removed": [
+        "Unused FBX model loader module removed"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.559",
+      "date": "2026-12-19",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #605",
+      "description": "Full patch notes for Update v0.7.559 (#605), detailing all changes made on 19 December, 2026.",
+      "added": [
+        "Faction field added to all agent entries",
+        "Five new meme images added to the media library",
+        "Two new faction icons added for tanks"
+      ],
+      "changed": [
+        "Tank division field renamed to faction across all tank entries",
+        "Meme index updated with five new images"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.552",
+      "date": "2026-12-18",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #604",
+      "description": "Full patch notes for Update v0.7.552 (#604), detailing all changes made on 18 December, 2026.",
+      "added": [
+        "New news post published on the website",
+        "Two new news post images added",
+        "New news card image added",
+        "Local server experiment folder created"
+      ],
+      "changed": [
+        "News index updated with the latest articles",
+        "News post ordering adjusted",
+        "HEAT data fetcher tool updated"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.543",
+      "date": "2026-12-17",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #603",
+      "description": "Full patch notes for Update v0.7.543 (#603), detailing all changes made on 17 December, 2026.",
+      "added": [
+        "Seven new meme images added to the media library",
+        "New news post published with its accompanying image",
+        "New YouTube video backup added"
+      ],
+      "changed": [
+        "Project statistics updated",
+        "Cloudflare traffic statistics refreshed",
+        "Google Search Console export and index data updated",
+        "Changelog and daily commit records refreshed",
+        "Meme index updated with seven new images",
+        "News index updated with the latest post",
+        "Compatibility versions updated across four mod detail files"
+      ],
+      "removed": [
+        "Nothing was removed in this update"
+      ],
+      "fixed": [
+        "Four missing dates and one duplicate entry corrected in the changelog",
+        "Incorrect tank model path corrected"
+      ]
+    },
+    {
       "version": "0.7.530",
       "date": "2026-12-16",
       "author": "HEAT Labs Team",
