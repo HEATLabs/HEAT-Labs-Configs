@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T16:46:55.266900",
+    "last_updated": "2026-12-25T22:30:03.248031",
     "total_records": 30,
     "date_range": {
       "start": "2025-12-01",
-      "end": "2026-12-16"
+      "end": "2026-12-24"
     },
-    "total_days": 381
+    "total_days": 389
   },
   "daily_data": [
     {
@@ -2675,14 +2675,70 @@
       "data_cached": 1383581622,
       "total_requests": 38240,
       "unique_visitors": 2423
+    },
+    {
+      "date_iso": "2026-12-17",
+      "total_data_served": -1008768341,
+      "data_cached": 1619810609,
+      "total_requests": 39041,
+      "unique_visitors": 3166
+    },
+    {
+      "date_iso": "2026-12-18",
+      "total_data_served": -190344906,
+      "data_cached": 1762575510,
+      "total_requests": 54438,
+      "unique_visitors": 3234
+    },
+    {
+      "date_iso": "2026-12-19",
+      "total_data_served": -1221342859,
+      "data_cached": 1305784805,
+      "total_requests": 40779,
+      "unique_visitors": 2947
+    },
+    {
+      "date_iso": "2026-12-20",
+      "total_data_served": -895132220,
+      "data_cached": 1258728484,
+      "total_requests": 58296,
+      "unique_visitors": 3074
+    },
+    {
+      "date_iso": "2026-12-21",
+      "total_data_served": -126680835,
+      "data_cached": 1588112219,
+      "total_requests": 80651,
+      "unique_visitors": 2738
+    },
+    {
+      "date_iso": "2026-12-22",
+      "total_data_served": 81968224,
+      "data_cached": 1597683690,
+      "total_requests": 68495,
+      "unique_visitors": 2551
+    },
+    {
+      "date_iso": "2026-12-23",
+      "total_data_served": 1684987706,
+      "data_cached": 1434431165,
+      "total_requests": 67464,
+      "unique_visitors": 2680
+    },
+    {
+      "date_iso": "2026-12-24",
+      "total_data_served": 574412815,
+      "data_cached": 1116310675,
+      "total_requests": 55974,
+      "unique_visitors": 2507
     }
   ],
   "totals": {
     "all_time": {
-      "data_served_gb": 165.08,
-      "data_cached_gb": 44.48,
-      "total_requests": 18513663,
-      "total_visitors": 813632
+      "data_served_gb": 163.98,
+      "data_cached_gb": 56.16,
+      "total_requests": 18978801,
+      "total_visitors": 836529
     },
     "monthly": {
       "2025-12": {
@@ -2758,10 +2814,10 @@
         "visitors": 70305
       },
       "2026-12": {
-        "data_served_gb": 15.74,
-        "data_cached_gb": 13.0,
-        "requests": 762669,
-        "visitors": 41627
+        "data_served_gb": 14.64,
+        "data_cached_gb": 24.68,
+        "requests": 1227807,
+        "visitors": 64524
       }
     }
   }
