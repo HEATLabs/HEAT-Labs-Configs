@@ -246,8 +246,8 @@
         "builds": "https://cdn2.heatlabs.net/tanks/hstv-l/builds.json",
         "abilities": "https://cdn2.heatlabs.net/tanks/hstv-l/abilities.json",
         "missions": "https://cdn2.heatlabs.net/game-data/missions.json",
-        "modelSD": "https://cdn4.heatlabs.net/glb-models/placeholder.glb",
-        "modelHD": "https://cdn4.heatlabs.net/glb-models/placeholder.glb",
+        "modelSD": "https://cdn4.heatlabs.net/glb-models/hstv-l/hstv-l_sd.glb",
+        "modelHD": "https://cdn4.heatlabs.net/glb-models/hstv-l/hstv-l_hd.glb",
         "statistics": {
             "lethality": 60,
             "mobility": 70,
