@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "total_pages": 165,
+    "total_pages": 166,
     "source_file": "page-data.xlsx",
-    "export_timestamp": "2026-12-26T15:07:44.097637"
+    "export_timestamp": "2026-12-28T12:49:57.107991"
   },
   "pages": [
     {
@@ -818,6 +818,13 @@
       "breadcrumb_status": "UNKNOWN"
     },
     {
+      "url": "https://heatlabs.net/playground/tank-workshop",
+      "gsc_status": "PENDING",
+      "g_api_status": "PENDING",
+      "https_status": "UNKNOWN",
+      "breadcrumb_status": "UNKNOWN"
+    },
+    {
       "url": "https://heatlabs.net/playground/tierlist",
       "gsc_status": "INDEXED",
       "g_api_status": "INDEXED",
@@ -1163,22 +1170,22 @@
   ],
   "statistics": {
     "google_index_data": {
-      "pending": 88,
+      "pending": 89,
       "not_indexed": 0,
       "indexed": 77
     },
     "google_api_status": {
-      "pending": 59,
+      "pending": 60,
       "not_indexed": 0,
       "indexed": 106
     },
     "https_page_status": {
-      "unknown": 137,
+      "unknown": 138,
       "not_https": 0,
       "https": 28
     },
     "breadcrumb_status": {
-      "unknown": 137,
+      "unknown": 138,
       "invalid": 0,
       "valid": 28
     }
