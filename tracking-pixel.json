@@ -955,12 +955,12 @@
       "html_title": "PWA App - HEAT Labs"
     },
     {
-      "page_name": "Mobile App",
-      "page_identifier": "//app.heatlabs.net",
-      "html_file": "//app.heatlabs.net",
-      "pixel_filename": "pcwstats-tracker-pixel-heat-labs-mobile-app.png",
-      "pixel_url": "https://views.heatlabs.net/api/track/pcwstats-tracker-pixel-heat-labs-mobile-app.png",
-      "html_title": "Mobile App - HEAT Labs"
+      "page_name": "Tank Workshop",
+      "page_identifier": "tank-workshop",
+      "html_file": "playground/tank-workshop",
+      "pixel_filename": "pcwstats-tracker-pixel-tank-workshop.png",
+      "pixel_url": "https://views.heatlabs.net/api/track/pcwstats-tracker-pixel-tank-workshop.png",
+      "html_title": "Tank Workshop - HEAT Labs"
     },
     {
       "page_name": "Tank Roulette",
