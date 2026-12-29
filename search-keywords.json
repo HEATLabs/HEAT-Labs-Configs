@@ -205,9 +205,15 @@
   },
   {
     "name": "Tank Workshop",
-    "description": "Description Coming Soon",
+    "description": "Mix and match tank parts to create unique combinations",
     "path": "https://heatlabs.net/playground/tank-workshop",
     "keywords": ["workshop", "randomizer", "mixer"]
+  },
+  {
+    "name": "Game Tracker",
+    "description": "Track game updates, statistics and development history",
+    "path": "https://heatlabs.net/playground/game-tracker",
+    "keywords": ["updates", "history", "log"]
   },
   {
     "name": "Games",
