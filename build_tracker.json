@@ -101,108 +101,6 @@
                     ]
                 }
             ]
-        },
-        "World of Tanks: HEAT (Lodestar Build) (CW.ST.PRODUCTION)": {
-            "title": "World of Tanks: HEAT (Lodestar Build)",
-            "build_date": "2026.11.19 15:36:49",
-            "version": "0.0.476.6681",
-            "delay_preload": false,
-            "patches": [
-                {
-                    "type": "Install",
-                    "part": "client",
-                    "version_to": "0.0.476.6681",
-                    "files": [
-                        {
-                            "name": "cw_0.0.476.6681_client.wgpkg.001",
-                            "url": "http://dl-cw-gc.wargaming.net/cw.st.production/{secret}/patches/0.0.476.6681/cw_0.0.476.6681_client.wgpkg.001",
-                            "size": "3.91 GB",
-                            "unpacked_size": "26.81 GB"
-                        },
-                        {
-                            "name": "cw_0.0.476.6681_client.wgpkg.002",
-                            "url": "http://dl-cw-gc.wargaming.net/cw.st.production/{secret}/patches/0.0.476.6681/cw_0.0.476.6681_client.wgpkg.002",
-                            "size": "3.91 GB",
-                            "unpacked_size": ""
-                        },
-                        {
-                            "name": "cw_0.0.476.6681_client.wgpkg.003",
-                            "url": "http://dl-cw-gc.wargaming.net/cw.st.production/{secret}/patches/0.0.476.6681/cw_0.0.476.6681_client.wgpkg.003",
-                            "size": "3.91 GB",
-                            "unpacked_size": ""
-                        },
-                        {
-                            "name": "cw_0.0.476.6681_client.wgpkg.004",
-                            "url": "http://dl-cw-gc.wargaming.net/cw.st.production/{secret}/patches/0.0.476.6681/cw_0.0.476.6681_client.wgpkg.004",
-                            "size": "3.91 GB",
-                            "unpacked_size": ""
-                        },
-                        {
-                            "name": "cw_0.0.476.6681_client.wgpkg.005",
-                            "url": "http://dl-cw-gc.wargaming.net/cw.st.production/{secret}/patches/0.0.476.6681/cw_0.0.476.6681_client.wgpkg.005",
-                            "size": "3.91 GB",
-                            "unpacked_size": ""
-                        },
-                        {
-                            "name": "cw_0.0.476.6681_client.wgpkg.006",
-                            "url": "http://dl-cw-gc.wargaming.net/cw.st.production/{secret}/patches/0.0.476.6681/cw_0.0.476.6681_client.wgpkg.006",
-                            "size": "2.74 GB",
-                            "unpacked_size": ""
-                        }
-                    ]
-                }
-            ]
-        },
-        "World of Tanks: HEAT (Public Build) (HEAT.WW.PRODUCTION)": {
-            "title": "World of Tanks: HEAT (Public Build)",
-            "build_date": "2026.07.15 09:55:34",
-            "version": "1.3.0.2",
-            "delay_preload": false,
-            "patches": [
-                {
-                    "type": "Install",
-                    "part": "client",
-                    "version_to": "0.0.491.6820",
-                    "files": [
-                        {
-                            "name": "heat_0.0.491.6820_client.wgpkg.001",
-                            "url": "http://dl-cw-gc.wargaming.net/heat.ww.production/wds_default/patches/0.0.491.6820/heat_0.0.491.6820_client.wgpkg.001",
-                            "size": "3.91 GB",
-                            "unpacked_size": "28.95 GB"
-                        },
-                        {
-                            "name": "heat_0.0.491.6820_client.wgpkg.002",
-                            "url": "http://dl-cw-gc.wargaming.net/heat.ww.production/wds_default/patches/0.0.491.6820/heat_0.0.491.6820_client.wgpkg.002",
-                            "size": "3.91 GB",
-                            "unpacked_size": ""
-                        },
-                        {
-                            "name": "heat_0.0.491.6820_client.wgpkg.003",
-                            "url": "http://dl-cw-gc.wargaming.net/heat.ww.production/wds_default/patches/0.0.491.6820/heat_0.0.491.6820_client.wgpkg.003",
-                            "size": "3.91 GB",
-                            "unpacked_size": ""
-                        },
-                        {
-                            "name": "heat_0.0.491.6820_client.wgpkg.004",
-                            "url": "http://dl-cw-gc.wargaming.net/heat.ww.production/wds_default/patches/0.0.491.6820/heat_0.0.491.6820_client.wgpkg.004",
-                            "size": "3.91 GB",
-                            "unpacked_size": ""
-                        },
-                        {
-                            "name": "heat_0.0.491.6820_client.wgpkg.005",
-                            "url": "http://dl-cw-gc.wargaming.net/heat.ww.production/wds_default/patches/0.0.491.6820/heat_0.0.491.6820_client.wgpkg.005",
-                            "size": "3.91 GB",
-                            "unpacked_size": ""
-                        },
-                        {
-                            "name": "heat_0.0.491.6820_client.wgpkg.006",
-                            "url": "http://dl-cw-gc.wargaming.net/heat.ww.production/wds_default/patches/0.0.491.6820/heat_0.0.491.6820_client.wgpkg.006",
-                            "size": "3.69 GB",
-                            "unpacked_size": ""
-                        }
-                    ]
-                }
-            ]
         }
     },
     "hashes": {
@@ -659,20 +557,6 @@
                 "content_hash": "17c505e214b34f7d27ca6f170fc0c129e8299dec8faafd912acb683f66c3ae2d",
                 "version_name": "1.3.0.1"
             },
-            {
-                "build_date": "2026.07.15 09:55:34",
-                "content_hash": "b386848dd75b5eee0e920d81e521a7e86e4b5fff6d58281eabea75850420e4a0",
-                "version_name": "1.3.0.2"
-            }
-        ],
-        "World of Tanks: HEAT (Lodestar Build) (CW.ST.PRODUCTION)": [
-            {
-                "build_date": "2026.11.19 15:36:49",
-                "content_hash": "03b98cc54e917e57b5d2fe86bb819e727d9a37eb5ba4f80fcb2d1dd50412ceef",
-                "version_name": "0.0.476.6681"
-            }
-        ],
-        "World of Tanks: HEAT (Public Build) (HEAT.WW.PRODUCTION)": [
             {
                 "build_date": "2026.07.15 09:55:34",
                 "content_hash": "b386848dd75b5eee0e920d81e521a7e86e4b5fff6d58281eabea75850420e4a0",
