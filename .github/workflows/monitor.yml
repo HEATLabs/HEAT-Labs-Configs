@@ -1,0 +1,40 @@
+name: Check HEAT builds
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-monitor
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: actions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: actions/requirements.txt
+      - run: pip install -r requirements.txt
+      - run: python monitor.py
+      - name: Push updates
+        if: always()
+        run: |
+          git add -A .
+          [ -f ../build_tracker.json ] && git add ../build_tracker.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Updated game build tracker index"
+          git pull --rebase
+          git push
