@@ -130,7 +130,7 @@ async def check_build(session, game_id, cdn, name, tracker):
         "content_hash": hashlib.sha256(content.encode("utf-8")).hexdigest(),
         "version_name": (patches.findtext("version_name") or "").strip(),
     }
-    key = f"{name} ({game_id})"
+    key = name
     details = describe(patches, name, current["build_date"], current["version_name"])
     if tracker["latest"].get(key) != details:
         tracker["latest"][key] = details
