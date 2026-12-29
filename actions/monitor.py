@@ -13,8 +13,7 @@ TRACKER_FILE = BASE_DIR.parent / "game_tracker.json"
 PROTOCOL_VERSION = "7.9"
 EU = "https://wgus-eu.wargaming.net"
 BUILDS = {
-    "CW.ST.PRODUCTION": (EU, "World of Tanks: HEAT (Lodestar Build)"),
-    "HEAT.WW.PRODUCTION": (EU, "World of Tanks: HEAT (Public Build)"),
+    "HEAT.WW.PRODUCTION": (EU, "World of Tanks: HEAT"),
 }
 
 
@@ -58,7 +57,7 @@ def best_seed(patches):
     return max(seeds, key=lambda u: int(u.get("threads", 0))).text.strip()
 
 
-def describe(patches, name, build_date, version_name):
+def describe(patches, name, build_date, version_name, build_type):
     seed = best_seed(patches)
     result = []
     for chain in patches.findall("patches_chain"):
@@ -85,9 +84,31 @@ def describe(patches, name, build_date, version_name):
         "title": name,
         "build_date": build_date,
         "version": version_name,
+        "type": build_type,
         "delay_preload": (patches.findtext("delay_preload") or "").strip().lower() == "true",
         "patches": result,
     }
+
+
+def classify_build(previous, current):
+    if not previous:
+        return "Release"
+    prev = previous.get("version_name", "") or ""
+    curr = current.get("version_name", "") or ""
+    if prev == curr:
+        return previous.get("type", "Patch")
+    prev_parts = prev.split(".")
+    curr_parts = curr.split(".")
+    for i in range(4):
+        p = prev_parts[i] if i < len(prev_parts) else "0"
+        c = curr_parts[i] if i < len(curr_parts) else "0"
+        if p != c:
+            if i < 2:
+                return "Update"
+            if i == 2:
+                return "Patch"
+            return "Hot-Fix"
+    return "Patch"
 
 
 def save(tracker):
@@ -130,19 +151,33 @@ async def check_build(session, game_id, cdn, name, tracker):
         "content_hash": hashlib.sha256(content.encode("utf-8")).hexdigest(),
         "version_name": (patches.findtext("version_name") or "").strip(),
     }
-    key = name
-    details = describe(patches, name, current["build_date"], current["version_name"])
-    if tracker["latest"].get(key) != details:
-        tracker["latest"][key] = details
-        save(tracker)
 
+    key = name
     history = tracker["hashes"].get(key, [])
-    if current in history:
+    if current in history or any(
+        h.get("content_hash") == current["content_hash"]
+        and h.get("version_name") == current["version_name"]
+        and h.get("build_date") == current["build_date"]
+        for h in history
+    ):
         print(f"No changes: {key}")
         return
 
-    print(f"Change detected: {key} {current['version_name']}")
-    tracker["hashes"][key] = history + [current]
+    previous = history[-1] if history else None
+    build_type = classify_build(previous, current)
+
+    print(f"Change detected: {key} {current['version_name']} ({build_type})")
+
+    details = describe(patches, key, current["build_date"], current["version_name"], build_type)
+    tracker["latest"][key] = details
+
+    entry = {
+        "build_date": current["build_date"],
+        "content_hash": current["content_hash"],
+        "version_name": current["version_name"],
+        "type": build_type,
+    }
+    tracker["hashes"][key] = history + [entry]
     save(tracker)
 
 
