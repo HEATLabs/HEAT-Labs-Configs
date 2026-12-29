@@ -31,7 +31,7 @@ jobs:
         if: always()
         run: |
           git add -A .
-          [ -f ../build_tracker.json ] && git add ../build_tracker.json
+          [ -f ../build_tracker.json ] && git add ../game_tracker.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

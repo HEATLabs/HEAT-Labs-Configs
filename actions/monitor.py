@@ -9,7 +9,7 @@ from pathlib import Path
 import aiohttp
 
 BASE_DIR = Path(__file__).parent
-TRACKER_FILE = BASE_DIR.parent / "build_tracker.json"
+TRACKER_FILE = BASE_DIR.parent / "game_tracker.json"
 PROTOCOL_VERSION = "7.9"
 EU = "https://wgus-eu.wargaming.net"
 BUILDS = {
