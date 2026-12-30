@@ -1,102 +1,102 @@
 {
   "2026-09-26": {
     "breadcrumbs": {
-      "invalid": 0,
-      "valid": 54
+      "invalid": "N/A",
+      "valid": "N/A"
     },
     "coverage": {
       "not_indexed": "N/A",
       "indexed": "N/A",
-      "impressions": 1192
+      "impressions": "N/A"
     },
     "https": {
-      "non_https_urls": 0,
-      "https_urls": 54
+      "non_https_urls": "N/A",
+      "https_urls": "N/A"
     },
     "video_indexing": {
       "no_video_indexed": "N/A",
       "video_indexed": "N/A",
-      "impressions": 0
+      "impressions": "N/A"
     }
   },
   "2026-09-27": {
     "breadcrumbs": {
-      "invalid": 0,
-      "valid": 54
+      "invalid": "N/A",
+      "valid": "N/A"
     },
     "coverage": {
       "not_indexed": "N/A",
       "indexed": "N/A",
-      "impressions": 1136
+      "impressions": "N/A"
     },
     "https": {
-      "non_https_urls": 0,
-      "https_urls": 54
+      "non_https_urls": "N/A",
+      "https_urls": "N/A"
     },
     "video_indexing": {
       "no_video_indexed": "N/A",
       "video_indexed": "N/A",
-      "impressions": 0
+      "impressions": "N/A"
     }
   },
   "2026-09-28": {
     "breadcrumbs": {
-      "invalid": 0,
-      "valid": 54
+      "invalid": "N/A",
+      "valid": "N/A"
     },
     "coverage": {
       "not_indexed": "N/A",
       "indexed": "N/A",
-      "impressions": 980
+      "impressions": "N/A"
     },
     "https": {
-      "non_https_urls": 0,
-      "https_urls": 54
+      "non_https_urls": "N/A",
+      "https_urls": "N/A"
     },
     "video_indexing": {
-      "no_video_indexed": 11,
-      "video_indexed": 0,
-      "impressions": 0
+      "no_video_indexed": "N/A",
+      "video_indexed": "N/A",
+      "impressions": "N/A"
     }
   },
   "2026-09-29": {
     "breadcrumbs": {
-      "invalid": 0,
-      "valid": 53
+      "invalid": "N/A",
+      "valid": "N/A"
     },
     "coverage": {
       "not_indexed": "N/A",
       "indexed": "N/A",
-      "impressions": 1006
+      "impressions": "N/A"
     },
     "https": {
-      "non_https_urls": 0,
-      "https_urls": 54
+      "non_https_urls": "N/A",
+      "https_urls": "N/A"
     },
     "video_indexing": {
-      "no_video_indexed": 13,
-      "video_indexed": 0,
-      "impressions": 0
+      "no_video_indexed": "N/A",
+      "video_indexed": "N/A",
+      "impressions": "N/A"
     }
   },
   "2026-09-30": {
     "breadcrumbs": {
-      "invalid": 0,
-      "valid": 53
+      "invalid": "N/A",
+      "valid": "N/A"
     },
     "coverage": {
       "not_indexed": "N/A",
       "indexed": "N/A",
-      "impressions": 1074
+      "impressions": "N/A"
     },
     "https": {
-      "non_https_urls": 0,
-      "https_urls": 53
+      "non_https_urls": "N/A",
+      "https_urls": "N/A"
     },
     "video_indexing": {
-      "no_video_indexed": 13,
-      "video_indexed": 0,
-      "impressions": 0
+      "no_video_indexed": "N/A",
+      "video_indexed": "N/A",
+      "impressions": "N/A"
     }
   },
   "2026-10-01": {
@@ -1745,9 +1745,9 @@
       "valid": 62
     },
     "coverage": {
-      "not_indexed": "N/A",
-      "indexed": "N/A",
-      "impressions": "N/A"
+      "not_indexed": 229,
+      "indexed": 122,
+      "impressions": 1258
     },
     "https": {
       "non_https_urls": 0,
@@ -1765,9 +1765,9 @@
       "valid": 62
     },
     "coverage": {
-      "not_indexed": "N/A",
-      "indexed": "N/A",
-      "impressions": "N/A"
+      "not_indexed": 229,
+      "indexed": 122,
+      "impressions": 1434
     },
     "https": {
       "non_https_urls": 0,
@@ -1785,9 +1785,9 @@
       "valid": 62
     },
     "coverage": {
-      "not_indexed": "N/A",
-      "indexed": "N/A",
-      "impressions": "N/A"
+      "not_indexed": 229,
+      "indexed": 122,
+      "impressions": 1281
     },
     "https": {
       "non_https_urls": 0,
@@ -1796,10 +1796,110 @@
     "video_indexing": {
       "no_video_indexed": 21,
       "video_indexed": 0,
-      "impressions": "N/A"
+      "impressions": 0
     }
   },
   "2026-12-25": {
+    "breadcrumbs": {
+      "invalid": 0,
+      "valid": 63
+    },
+    "coverage": {
+      "not_indexed": 229,
+      "indexed": 122,
+      "impressions": 1334
+    },
+    "https": {
+      "non_https_urls": 0,
+      "https_urls": 62
+    },
+    "video_indexing": {
+      "no_video_indexed": 20,
+      "video_indexed": 0,
+      "impressions": 0
+    }
+  },
+  "2026-12-26": {
+    "breadcrumbs": {
+      "invalid": 0,
+      "valid": 63
+    },
+    "coverage": {
+      "not_indexed": 232,
+      "indexed": 126,
+      "impressions": 1421
+    },
+    "https": {
+      "non_https_urls": 0,
+      "https_urls": 63
+    },
+    "video_indexing": {
+      "no_video_indexed": 20,
+      "video_indexed": 0,
+      "impressions": 0
+    }
+  },
+  "2026-12-27": {
+    "breadcrumbs": {
+      "invalid": 0,
+      "valid": 63
+    },
+    "coverage": {
+      "not_indexed": 232,
+      "indexed": 126,
+      "impressions": 1431
+    },
+    "https": {
+      "non_https_urls": 0,
+      "https_urls": 63
+    },
+    "video_indexing": {
+      "no_video_indexed": 20,
+      "video_indexed": 0,
+      "impressions": 0
+    }
+  },
+  "2026-12-28": {
+    "breadcrumbs": {
+      "invalid": 0,
+      "valid": 64
+    },
+    "coverage": {
+      "not_indexed": 232,
+      "indexed": 126,
+      "impressions": 1153
+    },
+    "https": {
+      "non_https_urls": 0,
+      "https_urls": 63
+    },
+    "video_indexing": {
+      "no_video_indexed": 20,
+      "video_indexed": 0,
+      "impressions": 0
+    }
+  },
+  "2026-12-29": {
+    "breadcrumbs": {
+      "invalid": 0,
+      "valid": 64
+    },
+    "coverage": {
+      "not_indexed": "N/A",
+      "indexed": "N/A",
+      "impressions": "N/A"
+    },
+    "https": {
+      "non_https_urls": 0,
+      "https_urls": 64
+    },
+    "video_indexing": {
+      "no_video_indexed": "N/A",
+      "video_indexed": "N/A",
+      "impressions": "N/A"
+    }
+  },
+  "2026-12-30": {
     "breadcrumbs": {
       "invalid": "N/A",
       "valid": "N/A"
@@ -1811,7 +1911,7 @@
     },
     "https": {
       "non_https_urls": 0,
-      "https_urls": 62
+      "https_urls": 64
     },
     "video_indexing": {
       "no_video_indexed": "N/A",
