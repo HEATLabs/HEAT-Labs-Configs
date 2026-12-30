@@ -1,42 +1,202 @@
 {
   "updates": [
     {
-      "version": "0.7.643",
+      "version": "0.7.743",
+      "date": "2026-12-29",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #615",
+      "description": "Full patch notes for Update v0.7.743 (#615), detailing all changes made on 29 December, 2026.",
+      "added": [
+        "New Game Tracker page with its supporting JavaScript and CSS",
+        "New game build monitoring system with GitHub Actions integration",
+        "Game build history log added to track previous builds",
+        "New Tank Workshop feature with its complete JavaScript and CSS files",
+        "One new work-in-progress page added to the website",
+        "Placeholder files added for upcoming playground features and work-in-progress pages",
+        "Two missing tank icon assets added",
+        "Longshot map video added to the media library",
+        "New meme image added to the media library",
+        "Support Us button added to the homepage",
+        "Combination counter added to the work-in-progress Tank Workshop",
+        "Experimental Tank Workshop page logic added",
+        "Missing playground card assets and functionality added"
+      ],
+      "changed": [
+        "Game Tracker updated with a new page layout and improved tracking logic",
+        "Game Tracker build data reorganized with corrected file naming and additional data fields",
+        "Game Tracker build dates repaired and duplicate entries removed",
+        "Tank Workshop SEO descriptions updated",
+        "Model paths updated across the configuration files to reflect their new locations",
+        "M1E1 model paths and public model files updated",
+        "M1E1 models refreshed in the development repository",
+        "Support Us page layout improved and button styling updated",
+        "Website sitemap updated with two previously missing pages",
+        "Playground cards updated across two pages",
+        "Playground card button icon updated",
+        "Placeholder model detection improved",
+        "Support Us page options cleaned up to remove duplicate entries"
+      ],
+      "removed": [
+        "Lodestar data fetching removed from the Game Tracker action",
+        "LSP data removed from the Game Tracker due to missing information",
+        "Game ID removed from the game build monitor",
+        "Duplicate and leftover model files removed",
+        "Deprecated model files removed",
+        "One placeholder model file renamed",
+        "Two placeholder models moved into their dedicated folder",
+        "One duplicate option removed from the Support Us page"
+      ],
+      "fixed": [
+        "Incorrect latest build information in the Game Tracker corrected",
+        "Missing type field added to build data and hash information",
+        "Missing description added to the Tank Workshop search index entry",
+        "Incorrect model repository folder name corrected",
+        "Support Us page buttons updated with their missing styles"
+      ]
+    },
+    {
+      "version": "0.7.704",
+      "date": "2026-12-28",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #614",
+      "description": "Full patch notes for Update v0.7.704 (#614), detailing all changes made on 28 December, 2026.",
+      "added": [
+        "ALVT GLB models and supporting model files added",
+        "Missing XM1-90 Bot model paths added",
+        "Fifth image added to every tank gallery set",
+        "Missing gallery images added to the map index",
+        "Placeholder files added for an upcoming playground feature",
+        "Turret swapping mode added to the Model Viewer development tools",
+        "Local model loading added to Model Viewer development mode",
+        "Turret swapping dropdown added with a list of compatible tanks"
+      ],
+      "changed": [
+        "ALVT model paths updated across the configuration files",
+        "M1E1 model files updated",
+        "Model Viewer development mode expanded to support gun swapping",
+        "Tank gallery image naming format updated",
+        "Gallery loading optimized to initially load only the first four images",
+        "Gallery logic updated to support more than four images",
+        "Model Viewer turret swapping interface improved with a dropdown containing compatible tanks"
+      ],
+      "removed": [
+        "Deprecated mobile app promotional page removed",
+        "Redundant mobile app build list removed from the mobile app repository",
+        "Unused JavaScript and CSS files from deprecated pages removed",
+        "Gallery image caption bar removed",
+        "Unused footer section removed from the Tank Workshop page",
+        "Unused CTA section removed from one work-in-progress page",
+        "Leftover module components removed from the Model Viewer"
+      ],
+      "fixed": [
+        "ALVT GLB models corrected",
+        "Missing imports and sections added to a work-in-progress page",
+        "Incorrect page title corrected on a work-in-progress page"
+      ]
+    },
+    {
+      "version": "0.7.679",
+      "date": "2026-12-27",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #613",
+      "description": "Full patch notes for Update v0.7.679 (#613), detailing all changes made on 27 December, 2026.",
+      "added": [
+        "XM1-90 model files and GLB models added",
+        "New XM1-90 model paths added to the tank configuration data",
+        "One new meme image added to the media library",
+        "Reset Lights button added to Model Viewer development mode",
+        "Improved screenshot functionality added to the Model Viewer, including cleaner file naming and support for displaying development helpers"
+      ],
+      "changed": [
+        "Model Viewer development mode expanded with improved model inspection tools",
+        "Model Viewer development mode expanded with a larger model configuration tab",
+        "Model Viewer development mode updated to open in its own window on desktop",
+        "Model geometry detection improved in development mode",
+        "Rotation button updated to remain visible across all scenes in the Module Viewer"
+      ],
+      "removed": [
+        "Unused camera tab removed from Model Viewer development mode",
+        "Outdated module compatibility check removed from the Model Viewer"
+      ],
+      "fixed": [
+        "Nothing was fixed in this update"
+      ]
+    },
+    {
+      "version": "0.7.666",
+      "date": "2026-12-26",
+      "author": "HEAT Labs Team",
+      "title": "Update Number #612",
+      "description": "Full patch notes for Update v0.7.666 (#612), detailing all changes made on 26 December, 2026.",
+      "added": [
+        "HSTV-L GLB models and supporting model files added",
+        "One new meme image added to the media library",
+        "New map added to the website with its supporting image assets",
+        "New work-in-progress map page added",
+        "Local copy of Three.js added to the static CDN",
+        "Placeholder model loader files added",
+        "Missing tracking pixel links added to all development Easter egg posts",
+        "Turntable rotation toggle added to the Model Viewer exhibition scene",
+        "New header image added to an existing blog post"
+      ],
+      "changed": [
+        "HSTV-L model paths updated",
+        "Map index updated with the new map",
+        "Blog post card image updated",
+        "Model Viewer development mode expanded with additional tools",
+        "Module Viewer development mode now defaults to having all options disabled",
+        "Blog post updated with its new header image"
+      ],
+      "removed": [
+        "Deprecated modules removed from the main static CDN",
+        "References to deprecated modules removed from the website's tank pages",
+        "Deprecated module references removed from all development tank pages",
+        "One deprecated library file removed from the development repository"
+      ],
+      "fixed": [
+        "Incorrect map ID corrected in the configuration data and website",
+        "Incorrect tracking pixel link corrected in a blog post",
+        "Incorrect embed link corrected on the new map page"
+      ]
+    },
+    {
+      "version": "0.7.644",
       "date": "2026-12-25",
       "author": "HEAT Labs Team",
       "title": "Update Number #611",
-      "description": "Full patch notes for Update v0.7.643 (#611), detailing all changes made on 25 December, 2026.",
+      "description": "Full patch notes for Update v0.7.644 (#611), detailing all changes made on 25 December, 2026.",
       "added": [
-        "New blog post published on the website",
-        "Three new blog post images added",
-        "New news post published with its accompanying image",
-        "Screenshot quality options now share a common tooltip",
-        "Two additional UI scaling options added to the model viewer",
-        "New tooltip added for the gun angle slider",
-        "Toolbar buttons standardized to their default sizing ahead of the upcoming refactor"
+        "New blog post published with year-wide website traffic statistics",
+        "Four missing images added for the latest blog post",
+        "Three new blog post images added to the media library",
+        "New news post image added to the media library",
+        "Two additional UI scaling options added to the Model Viewer",
+        "Tooltip added for the gun angle slider",
+        "Shared tooltip added for screenshot quality options"
       ],
       "changed": [
-        "Blog post index updated with the latest article",
-        "Search keyword and tracking pixel indexes updated with the new blog post",
-        "News index updated with a new post",
+        "Project statistics and Cloudflare traffic data updated",
+        "Google Search Console export and index data refreshed",
+        "Changelog and daily commit records updated",
+        "Blog post index updated with the latest publication",
+        "News index updated with one new post",
+        "Blog post titles synchronized across website data, search keywords, and tracking pixel indexes",
         "Two blog post image assets adjusted for better formatting",
-        "Blog post names synchronized across the website, search index, and tracking pixel index",
-        "Website sitemap updated with the latest blog post",
-        "Model viewer dial styling and turret dial tooltip improved",
-        "Model viewer dropdown sizing adjusted to respect UI scaling settings",
-        "Gun angle slider redesigned to match the model viewer's button styling",
-        "Feature toggle button wording improved",
-        "Model viewer toolbar button sizing standardized",
-        "Screenshot quality options now use a shared tooltip"
+        "Model Viewer dial styling and dropdown sizing improved",
+        "Model Viewer gun angle slider updated to better match the interface design",
+        "Turret dial tooltip wording and sizing refined",
+        "Model Viewer feature toggle button wording improved",
+        "Model Viewer toolbar buttons standardized before the interface refactor",
+        "Model Viewer UI scaling options expanded and integrated into dropdown sizing"
       ],
       "removed": [
         "Nothing was removed in this update"
       ],
       "fixed": [
         "Incorrect blog post image asset name corrected",
-        "Disabled tracking pixel tag fixed in an older blog post",
-        "Model viewer dial buttons corrected to match the standard UI sizing",
-        "Mobile model viewer performance issue fixed when switching free camera mode on and off"
+        "Disabled tracking pixel tag restored in an older blog post",
+        "Model Viewer dial buttons corrected to match the standard button sizing",
+        "Mobile Model Viewer performance issue fixed when switching free camera mode on and off"
       ]
     },
     {
