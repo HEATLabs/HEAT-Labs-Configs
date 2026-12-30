@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25T22:30:03.248031",
+    "last_updated": "2026-12-30T23:55:14.575279",
     "total_records": 30,
     "date_range": {
       "start": "2025-12-01",
-      "end": "2026-12-24"
+      "end": "2026-12-29"
     },
-    "total_days": 389
+    "total_days": 394
   },
   "daily_data": [
     {
@@ -2731,14 +2731,49 @@
       "data_cached": 1116310675,
       "total_requests": 55974,
       "unique_visitors": 2507
+    },
+    {
+      "date_iso": "2026-12-25",
+      "total_data_served": 181385207,
+      "data_cached": 1883887769,
+      "total_requests": 54058,
+      "unique_visitors": 2762
+    },
+    {
+      "date_iso": "2026-12-26",
+      "total_data_served": -2495903,
+      "data_cached": 1394599402,
+      "total_requests": 41176,
+      "unique_visitors": 2389
+    },
+    {
+      "date_iso": "2026-12-27",
+      "total_data_served": -1080433840,
+      "data_cached": 1118329453,
+      "total_requests": 49534,
+      "unique_visitors": 2975
+    },
+    {
+      "date_iso": "2026-12-28",
+      "total_data_served": -367278854,
+      "data_cached": 1208780029,
+      "total_requests": 43673,
+      "unique_visitors": 2719
+    },
+    {
+      "date_iso": "2026-12-29",
+      "total_data_served": -897569588,
+      "data_cached": 643900409,
+      "total_requests": 35252,
+      "unique_visitors": 2522
     }
   ],
   "totals": {
     "all_time": {
-      "data_served_gb": 163.98,
-      "data_cached_gb": 56.16,
-      "total_requests": 18978801,
-      "total_visitors": 836529
+      "data_served_gb": 161.81,
+      "data_cached_gb": 62.41,
+      "total_requests": 19202494,
+      "total_visitors": 849896
     },
     "monthly": {
       "2025-12": {
@@ -2814,10 +2849,10 @@
         "visitors": 70305
       },
       "2026-12": {
-        "data_served_gb": 14.64,
-        "data_cached_gb": 24.68,
-        "requests": 1227807,
-        "visitors": 64524
+        "data_served_gb": 12.48,
+        "data_cached_gb": 30.93,
+        "requests": 1451500,
+        "visitors": 77891
       }
     }
   }
